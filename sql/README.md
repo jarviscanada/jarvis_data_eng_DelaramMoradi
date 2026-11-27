@@ -54,3 +54,8 @@ FROM cd.members
 
 ```sql
 SELECT blah blah 
+```
+
+
+## Attributions
+https://pgexercises.com/gettingstarted.html
