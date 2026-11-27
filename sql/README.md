@@ -1,17 +1,20 @@
-# Introduction
+# RDMBS and SQL
 
-# SQL Queries
+## Introduction
 
-###### Table Setup (DDL)
+## SQL Queries
 
-###### Question 1: Show all members
+### Table Setup (DDL)
+
+
+### Question 1: Show all members
 
 ```sql
 SELECT *
 FROM cd.members
 ```
 
-###### Question 2: Lorem ipsum...
+### Question 2: Lorem ipsum...
 
 ```sql
 SELECT blah blah 
