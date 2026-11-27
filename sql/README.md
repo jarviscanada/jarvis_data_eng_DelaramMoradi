@@ -43,17 +43,79 @@
     );
 ```
 
-### Question 1: Show all members
+### Question 1: Insert some data into a table
 
 ```sql
-SELECT *
-FROM cd.members
+INSERT INTO cd.facilities (
+    facid, name, membercost, guestcost, initialoutlay, monthlymaintenance
+)
+VALUES
+    (9, 'Spa', 20, 30, 100000, 800);
 ```
 
-### Question 2: Lorem ipsum...
+### Question 2: Insert calculated data into a table
 
 ```sql
-SELECT blah blah 
+INSERT INTO cd.facilities (
+    facid, name, membercost, guestcost, initialoutlay, monthlymaintenance
+)
+VALUES
+    (
+            (SELECT MAX(facid) FROM cd.facilities)+1,
+            'Spa', 20, 30, 100000, 800
+    );
+```
+
+### Question 3:  Update some existing data
+```sql
+UPDATE 
+  cd.facilities 
+SET 
+  initialoutlay = 10000 
+WHERE 
+  name = 'Tennis Court 2';
+```
+
+
+### Question 4:  Update a row based on the contents of another row
+```sql
+UPDATE 
+  cd.facilities 
+SET 
+  membercost = 1.1 *(
+    SELECT 
+      membercost 
+    FROM 
+      cd.facilities 
+    WHERE 
+      name = 'Tennis Court 1'
+  ), 
+  guestcost = 1.1 *(
+    SELECT 
+      guestcost 
+    FROM 
+      cd.facilities 
+    WHERE 
+      name = 'Tennis Court 1'
+  ) 
+WHERE 
+  name = 'Tennis Court 2';
+```
+
+
+### Question 5: Delete all bookings
+```sql
+DELETE FROM
+    cd.bookings;
+```
+
+
+### Question 6:  Delete a member from the cd.members table
+```sql
+DELETE FROM 
+  cd.members 
+WHERE 
+  memid = 37;
 ```
 
 

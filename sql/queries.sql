@@ -1,0 +1,62 @@
+-- Q1: Insert some data into a table
+INSERT INTO cd.facilities (
+    facid, name, membercost, guestcost, initialoutlay, monthlymaintenance
+)
+VALUES
+    (9, 'Spa', 20, 30, 100000, 800);
+
+
+-- Q2: Insert calculated data into a table
+INSERT INTO cd.facilities (
+    facid, name, membercost, guestcost, initialoutlay, monthlymaintenance
+)
+VALUES
+    (
+        (SELECT MAX(facid) FROM cd.facilities)+1,
+        'Spa', 20, 30, 100000, 800
+    );
+
+
+-- Q3: Update some existing data
+UPDATE
+    cd.facilities
+SET
+    initialoutlay = 10000
+WHERE
+    name = 'Tennis Court 2';
+
+
+-- Q4: Update a row based on the contents of another row
+UPDATE
+    cd.facilities
+SET
+    membercost = 1.1 *(
+        SELECT
+            membercost
+        FROM
+            cd.facilities
+        WHERE
+            name = 'Tennis Court 1'
+    ),
+    guestcost = 1.1 *(
+        SELECT
+            guestcost
+        FROM
+            cd.facilities
+        WHERE
+            name = 'Tennis Court 1'
+    )
+WHERE
+    name = 'Tennis Court 2';
+
+
+-- Q5: Delete all bookings
+DELETE FROM
+    cd.bookings;
+
+
+-- Q6:  Delete a member from the cd.members table
+DELETE FROM
+    cd.members
+WHERE
+    memid = 37;
