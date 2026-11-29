@@ -119,5 +119,22 @@ WHERE
 ```
 
 
+### Question 7: Control which rows are retrieved - part 2
+```sql
+SELECT 
+  facid, 
+  name, 
+  membercost, 
+  monthlymaintenance 
+FROM 
+  cd.facilities 
+WHERE 
+  membercost != 0 
+  AND membercost < 0.02 * monthlymaintenance;
+```
+
+
+
+
 ## Attributions
 https://pgexercises.com/gettingstarted.html

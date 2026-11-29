@@ -60,3 +60,17 @@ DELETE FROM
     cd.members
 WHERE
     memid = 37;
+
+
+-- Q7: Control which rows are retrieved - part 2
+SELECT
+    facid,
+    name,
+    membercost,
+    monthlymaintenance
+FROM
+    cd.facilities
+WHERE
+    membercost != 0
+  AND membercost < 0.02 * monthlymaintenance;
+
