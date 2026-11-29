@@ -134,6 +134,16 @@ WHERE
 ```
 
 
+### Question 8: Basic string searches
+```sql
+SELECT 
+  * 
+FROM 
+  cd.facilities 
+WHERE 
+  name LIKE '%Tennis%';
+
+```
 
 
 ## Attributions

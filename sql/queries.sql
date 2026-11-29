@@ -74,3 +74,13 @@ WHERE
     membercost != 0
   AND membercost < 0.02 * monthlymaintenance;
 
+
+-- Q8: Basic string searches
+SELECT
+    *
+FROM
+    cd.facilities
+WHERE
+    name LIKE '%Tennis%';
+
+
