@@ -188,6 +188,23 @@ UNION
 ```
 
 
+### Question 12: Retrieve the start times of members' bookings
+```sql
+SELECT 
+  cd.bookings.starttime 
+FROM 
+  cd.bookings 
+WHERE 
+  memid = (
+    SELECT 
+      memid 
+    FROM 
+      cd.members 
+    WHERE 
+      firstname = 'David' 
+      AND surname = 'Farrell'
+  );
+```
 
 
 ## Attributions
