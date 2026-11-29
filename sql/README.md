@@ -142,9 +142,18 @@ FROM
   cd.facilities 
 WHERE 
   name LIKE '%Tennis%';
-
 ```
 
+
+### Question 9: Matching against multiple possible values
+```sql
+SELECT 
+  * 
+FROM 
+  cd.facilities 
+WHERE 
+  facid IN (1, 5);
+```
 
 ## Attributions
 https://pgexercises.com/gettingstarted.html

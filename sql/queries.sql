@@ -84,3 +84,10 @@ WHERE
     name LIKE '%Tennis%';
 
 
+-- Q9: Matching against multiple possible values
+SELECT
+    *
+FROM
+    cd.facilities
+WHERE
+    facid IN (1, 5);
