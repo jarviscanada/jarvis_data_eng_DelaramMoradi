@@ -170,5 +170,25 @@ WHERE
 ```
 
 
+### Question 11: Combining results from multiple queries
+```sql
+(
+  SELECT 
+    surname 
+  FROM 
+    cd.members
+) 
+UNION 
+  (
+    SELECT 
+      name 
+    FROM 
+      cd.facilities
+  );
+```
+
+
+
+
 ## Attributions
 https://pgexercises.com/gettingstarted.html

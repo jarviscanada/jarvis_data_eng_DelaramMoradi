@@ -103,3 +103,19 @@ FROM
     cd.members
 WHERE
     joindate > '2012-09-01 00:00:00';
+
+
+-- Q11: Combining results from multiple queries
+(
+    SELECT
+        surname
+    FROM
+        cd.members
+)
+UNION
+(
+    SELECT
+        name
+    FROM
+        cd.facilities
+);
