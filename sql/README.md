@@ -155,5 +155,20 @@ WHERE
   facid IN (1, 5);
 ```
 
+
+### Question 10: Working with dates
+```sql
+SELECT 
+  memid, 
+  surname, 
+  firstname, 
+  joindate 
+FROM 
+  cd.members 
+WHERE 
+  joindate > '2012-09-01 00:00:00';
+```
+
+
 ## Attributions
 https://pgexercises.com/gettingstarted.html

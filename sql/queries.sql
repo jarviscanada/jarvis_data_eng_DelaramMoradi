@@ -91,3 +91,15 @@ FROM
     cd.facilities
 WHERE
     facid IN (1, 5);
+
+
+-- Q10: Working with dates
+SELECT
+    memid,
+    surname,
+    firstname,
+    joindate
+FROM
+    cd.members
+WHERE
+    joindate > '2012-09-01 00:00:00';
