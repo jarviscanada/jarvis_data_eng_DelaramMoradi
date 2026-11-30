@@ -381,6 +381,17 @@ ORDER BY
 ```
 
 
+### Question 23:  Produce a list of member names, with each row containing the total member count
+
+```sql
+SELECT 
+  COUNT(m.memid) OVER (), 
+  m.firstname, 
+  m.surname 
+FROM 
+  cd.members AS m;
+```
+
 
 
 ## Attributions
