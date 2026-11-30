@@ -407,6 +407,30 @@ FROM
 ```
 
 
+### Question 25:  Output the facility id that has the highest number of slots booked, again
+```sql
+SELECT 
+  facid, 
+  total 
+FROM 
+  (
+    SELECT 
+      facid, 
+      SUM(slots) AS total, 
+      RANK() OVER (
+        ORDER BY 
+          SUM(slots) DESC
+      ) AS rank 
+    FROM 
+      cd.bookings 
+    GROUP BY 
+      facid
+  ) 
+WHERE 
+  rank = 1;
+```
+
+
 
 ## Attributions
 https://pgexercises.com/gettingstarted.html
