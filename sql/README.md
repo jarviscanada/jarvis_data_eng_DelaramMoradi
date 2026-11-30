@@ -470,4 +470,8 @@ ORDER BY
 
 
 ## Attributions
-https://pgexercises.com/gettingstarted.html
+
+Exercises are from 
+<a href="https://pgexercises.com/">PostgreSQL Exercises</a>
+by <a href="http://www.zaltys.net/">Alisdair Owens</a>
+licensed under <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.
