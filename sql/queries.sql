@@ -181,3 +181,21 @@ ORDER BY
     recommender.surname,
     recommender.firstname;
 
+
+-- Q16: Produce a list of all members, along with their recommender, using no joins
+SELECT
+    DISTINCT recommendee.firstname || ' ' || recommendee.surname AS member,
+             (
+                 SELECT
+                     recommender.firstname || ' ' || recommender.surname AS recommender
+                 FROM
+                     cd.members recommender
+                 WHERE
+                     recommender.memid = recommendee.recommendedby
+             )
+FROM
+    cd.members AS recommendee
+ORDER BY
+    member;
+
+
