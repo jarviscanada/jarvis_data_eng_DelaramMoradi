@@ -7,29 +7,31 @@
 ### Table Setup (DDL)
 - cd.members
 ```sql
-    CREATE TABLE if not exists cd.members
-    (
-       memid integer NOT null primary KEY, 
-       surname varchar(200) NOT NULL, 
-       firstname varchar(200) NOT NULL, 
-       address varchar(300) NOT NULL, 
-       zipcode integer NOT NULL, 
-       telephone varchar(20) NOT NULL, 
-       recommendedby integer not NULL REFERENCES cd.members(memid) ON DELETE SET null,
-       joindate timestamp NOT NULL
+CREATE TABLE if not exists cd.members (
+                                          memid integer NOT null primary KEY,
+                                          surname varchar(200) NOT NULL,
+    firstname varchar(200) NOT NULL,
+    address varchar(300) NOT NULL,
+    zipcode integer NOT NULL,
+    telephone varchar(20) NOT NULL,
+    recommendedby integer not NULL REFERENCES cd.members(memid) ON DELETE
+    SET
+    null,
+    joindate timestamp NOT NULL
     );
+
 ```
 - cd.facilities
 ```sql
-    CREATE TABLE if not exists cd.facilities
-    (
-       facid integer NOT null primary KEY, 
-       name varchar(100) NOT NULL, 
-       membercost numeric NOT NULL, 
-       guestcost numeric NOT NULL, 
-       initialoutlay numeric NOT NULL, 
-       monthlymaintenance numeric NOT NULL
+CREATE TABLE if not exists cd.facilities (
+                                             facid integer NOT null primary KEY,
+                                             name varchar(100) NOT NULL,
+    membercost numeric NOT NULL,
+    guestcost numeric NOT NULL,
+    initialoutlay numeric NOT NULL,
+    monthlymaintenance numeric NOT NULL
     );
+
 ```
 - cd.bookings
 ```sql
@@ -57,13 +59,24 @@ VALUES
 
 ```sql
 INSERT INTO cd.facilities (
-    facid, name, membercost, guestcost, initialoutlay, monthlymaintenance
+    facid, name, membercost, guestcost,
+    initialoutlay, monthlymaintenance
 )
 VALUES
     (
-            (SELECT MAX(facid) FROM cd.facilities)+1,
-            'Spa', 20, 30, 100000, 800
+        (
+            SELECT
+                MAX(facid)
+            FROM
+                cd.facilities
+        )+ 1,
+        'Spa',
+        20,
+        30,
+        100000,
+        800
     );
+
 ```
 
 ### Question 3:  Update some existing data

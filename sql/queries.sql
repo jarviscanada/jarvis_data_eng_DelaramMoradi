@@ -8,13 +8,24 @@ VALUES
 
 -- Q2: Insert calculated data into a table
 INSERT INTO cd.facilities (
-    facid, name, membercost, guestcost, initialoutlay, monthlymaintenance
+    facid, name, membercost, guestcost,
+    initialoutlay, monthlymaintenance
 )
 VALUES
     (
-        (SELECT MAX(facid) FROM cd.facilities)+1,
-        'Spa', 20, 30, 100000, 800
+        (
+            SELECT
+                MAX(facid)
+            FROM
+                cd.facilities
+        )+ 1,
+        'Spa',
+        20,
+        30,
+        100000,
+        800
     );
+
 
 
 -- Q3: Update some existing data
