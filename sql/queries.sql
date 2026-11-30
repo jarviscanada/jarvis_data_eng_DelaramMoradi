@@ -299,3 +299,15 @@ SELECT
     m.surname
 FROM
     cd.members AS m;
+
+
+-- Q24:  Produce a numbered list of members
+SELECT
+    RANK() OVER (
+    ORDER BY
+      m.joindate ASC
+  ) AS row_number,
+    m.firstname,
+    m.surname
+FROM
+    cd.members AS m;

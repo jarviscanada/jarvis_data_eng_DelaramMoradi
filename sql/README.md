@@ -393,6 +393,20 @@ FROM
 ```
 
 
+### Question 24:  Produce a numbered list of members
+```sql
+SELECT 
+  RANK() OVER (
+    ORDER BY 
+      m.joindate ASC
+  ) AS row_number, 
+  m.firstname, 
+  m.surname 
+FROM 
+  cd.members AS m;
+```
+
+
 
 ## Attributions
 https://pgexercises.com/gettingstarted.html
