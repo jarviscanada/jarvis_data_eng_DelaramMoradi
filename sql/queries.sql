@@ -342,3 +342,15 @@ FROM
     cd.members;
 
 
+-- Q27:  Find telephone numbers with parentheses
+SELECT
+    memid,
+    telephone
+FROM
+    cd.members
+WHERE
+    telephone LIKE '%(___)%'
+ORDER BY
+    memid ASC;
+
+

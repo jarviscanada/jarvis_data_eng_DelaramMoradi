@@ -440,5 +440,20 @@ FROM
 ```
 
 
+### Question 27:  Find telephone numbers with parentheses
+```sql
+SELECT 
+  memid, 
+  telephone 
+FROM 
+  cd.members 
+WHERE 
+  telephone LIKE '%(___)%' 
+ORDER BY 
+  memid ASC;
+```
+
+
+
 ## Attributions
 https://pgexercises.com/gettingstarted.html
