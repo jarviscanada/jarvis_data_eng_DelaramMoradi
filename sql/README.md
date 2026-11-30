@@ -6,7 +6,7 @@
 
 ### Table Setup (DDL)
 - cd.members
-```
+```sql
     CREATE TABLE if not exists cd.members
     (
        memid integer NOT null primary KEY, 
@@ -20,7 +20,7 @@
     );
 ```
 - cd.facilities
-```
+```sql
     CREATE TABLE if not exists cd.facilities
     (
        facid integer NOT null primary KEY, 
@@ -32,7 +32,7 @@
     );
 ```
 - cd.bookings
-```
+```sql
       CREATE TABLE if not exists cd.bookings
     (
        bookid integer NOT null primary KEY, 
