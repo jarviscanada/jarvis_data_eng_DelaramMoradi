@@ -362,6 +362,25 @@ FROM
 ```
 
 
+### Question 22:  List each member's first booking after September 1st 2012
+```sql
+SELECT 
+  m.surname, 
+  m.firstname, 
+  m.memid, 
+  MIN(b.starttime) 
+FROM 
+  cd.members AS m 
+  LEFT JOIN cd.bookings AS b ON m.memid = b.memid 
+WHERE 
+  b.starttime >= '2012-09-01 00:00:00' 
+GROUP BY 
+  m.memid 
+ORDER BY 
+  m.memid;
+```
+
+
 
 
 ## Attributions
