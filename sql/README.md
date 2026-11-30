@@ -353,6 +353,15 @@ ORDER BY
 ```
 
 
+### Question 21:  Find the count of members who have made at least one booking
+```sql
+SELECT
+    COUNT(DISTINCT b.memid)
+FROM
+    cd.bookings AS b;
+```
+
+
 
 
 ## Attributions

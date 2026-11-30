@@ -266,3 +266,10 @@ GROUP BY
 ORDER BY
     facid,
     month;
+
+
+-- Q21:  Find the count of members who have made at least one booking
+SELECT
+    COUNT(DISTINCT b.memid)
+FROM
+    cd.bookings AS b;
