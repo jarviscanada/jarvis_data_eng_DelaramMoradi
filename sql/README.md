@@ -207,5 +207,25 @@ WHERE
 ```
 
 
+### Question 13:  Work out the start times of bookings for tennis courts
+```sql
+SELECT 
+  cd.bookings.starttime, 
+  cd.facilities.name 
+FROM 
+  cd.bookings 
+  LEFT JOIN cd.facilities ON cd.bookings.facid = cd.facilities.facid 
+WHERE 
+  (
+    cd.facilities.name LIKE 'Tennis Court%'
+  ) 
+  AND (
+    cd.bookings.starttime BETWEEN '2012-09-21' 
+    AND '2012-09-22'
+  ) 
+ORDER BY 
+  cd.bookings.starttime;
+```
+
 ## Attributions
 https://pgexercises.com/gettingstarted.html
