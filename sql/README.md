@@ -308,6 +308,25 @@ ORDER BY
 ```
 
 
+### Question 19:  List the total slots booked per facility in a given month
+```sql
+SELECT 
+  f.facid, 
+  SUM(b.slots) AS "Total Slots" 
+FROM 
+  cd.facilities AS f 
+  LEFT JOIN cd.bookings AS b ON f.facid = b.facid 
+WHERE 
+  b.starttime BETWEEN '2012-09-01 00:00:00' 
+  AND '2012-09-30 23:59:59' 
+GROUP BY 
+  f.facid 
+ORDER BY 
+  "Total Slots";
+```
+
+
+
 
 ## Attributions
 https://pgexercises.com/gettingstarted.html
