@@ -213,3 +213,16 @@ GROUP BY
 ORDER BY
     recommendedby ASC;
 
+
+-- Q18:  List the total slots booked per facility
+SELECT
+    f.facid,
+    SUM(b.slots)
+FROM
+    cd.facilities AS f
+        LEFT JOIN cd.bookings AS b ON f.facid = b.facid
+GROUP BY
+    f.facid
+ORDER BY
+    f.facid;
+
