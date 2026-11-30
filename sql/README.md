@@ -431,6 +431,14 @@ WHERE
 ```
 
 
+### Question 26:  Format the names of members
+```sql
+SELECT 
+  surname || ', ' || firstname AS name 
+FROM 
+  cd.members;
+```
+
 
 ## Attributions
 https://pgexercises.com/gettingstarted.html

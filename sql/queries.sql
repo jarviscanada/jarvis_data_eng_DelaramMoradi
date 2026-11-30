@@ -333,3 +333,12 @@ FROM
     )
 WHERE
     rank = 1;
+
+
+-- Q26:  Format the names of members
+SELECT
+    surname || ', ' || firstname AS name
+FROM
+    cd.members;
+
+
