@@ -244,6 +244,20 @@ ORDER BY
 ```
 
 
+### Question 15:  Produce a list of all members who have recommended another member
+```sql
+SELECT 
+  DISTINCT recommender.firstname, 
+  recommender.surname 
+FROM 
+  cd.members as recommendee 
+  INNER JOIN cd.members as recommender ON recommendee.recommendedby = recommender.memid 
+ORDER BY 
+  recommender.surname, 
+  recommender.firstname;
+```
+
+
 
 ## Attributions
 https://pgexercises.com/gettingstarted.html

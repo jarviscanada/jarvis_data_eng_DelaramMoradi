@@ -168,3 +168,16 @@ FROM
 ORDER BY
     recommendee.surname,
     recommendee.firstname;
+
+
+-- Q15:  Produce a list of all members who have recommended another member
+SELECT
+    DISTINCT recommender.firstname,
+             recommender.surname
+FROM
+    cd.members as recommendee
+        INNER JOIN cd.members as recommender ON recommendee.recommendedby = recommender.memid
+ORDER BY
+    recommender.surname,
+    recommender.firstname;
+
