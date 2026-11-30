@@ -277,6 +277,21 @@ ORDER BY
 ```
 
 
+### Question 17:  Count the number of recommendations each member makes
+```sql
+SELECT 
+  recommendedby, 
+  COUNT(recommendedby) 
+FROM 
+  cd.members 
+WHERE 
+  recommendedby IS NOT NULL 
+GROUP BY 
+  recommendedby 
+ORDER BY 
+  recommendedby ASC;
+```
+
 
 ## Attributions
 https://pgexercises.com/gettingstarted.html
