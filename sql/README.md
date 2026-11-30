@@ -227,5 +227,23 @@ ORDER BY
   cd.bookings.starttime;
 ```
 
+
+### Question 14:  Produce a list of all members, along with their recommender
+```sql
+SELECT 
+  recommendee.firstname, 
+  recommendee.surname, 
+  recommender.firstname, 
+  recommender.surname 
+FROM 
+  cd.members as recommendee 
+  LEFT JOIN cd.members as recommender ON recommendee.recommendedby = recommender.memid 
+ORDER BY 
+  recommendee.surname, 
+  recommendee.firstname;
+```
+
+
+
 ## Attributions
 https://pgexercises.com/gettingstarted.html
