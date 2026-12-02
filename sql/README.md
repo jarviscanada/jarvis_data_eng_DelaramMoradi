@@ -1,6 +1,11 @@
 # RDBMS and SQL
 
 ## Introduction
+The goal of this project is to create a database for a country club's data and
+write queries to answer questions regarding the data. The database is a PostgreSQL database in Docker,
+the tables are created using DDL (Data Definition Language) in [DBeaver](https://dbeaver.io/) (a database management tool),
+and the questions are responded to using DQL (Data Query Language). The queries cover a wide variety of SQL concepts, including
+aggregate functions, subqueries, and window functions.
 
 ## SQL Queries
 
