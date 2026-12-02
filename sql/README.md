@@ -1,4 +1,4 @@
-# RDMBS and SQL
+# RDBMS and SQL
 
 ## Introduction
 
@@ -408,15 +408,15 @@ FROM
 
 ### Question 24:  Produce a numbered list of members
 ```sql
-SELECT 
-  RANK() OVER (
+SELECT
+    ROW_NUMBER() OVER (
     ORDER BY 
       m.joindate ASC
-  ) AS row_number, 
-  m.firstname, 
-  m.surname 
-FROM 
-  cd.members AS m;
+  ) AS row_number,
+    m.firstname,
+    m.surname
+FROM
+    cd.members AS m;
 ```
 
 

@@ -314,7 +314,7 @@ FROM
 
 -- Q24:  Produce a numbered list of members
 SELECT
-    RANK() OVER (
+    ROW_NUMBER() OVER (
     ORDER BY
       m.joindate ASC
   ) AS row_number,
