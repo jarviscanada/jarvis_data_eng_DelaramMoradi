@@ -1,4 +1,4 @@
-# RDMBS and SQL
+# RDBMS and SQL
 
 ## Introduction
 
