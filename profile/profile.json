@@ -1,0 +1,81 @@
+{
+  "education": [
+    {
+      "awards_achievements": [
+        "Was awarded the International Master's Award of Excellence (IMAE)"
+      ],
+      "degree": "Computer Science Master's",
+      "department": "School of Computer Science",
+      "duration": "2024-2026",
+      "school_name": "University of Waterloo"
+    }
+  ],
+  "github_repo_root_url": "https://github.com/jarviscanada/jarvis_data_eng_DelaramMoradi",
+  "highlighted_projects": [
+    {
+      "description": "A SQLite relational database for a public library's catalogue data (work, item, copy, contributor, genre, etc) and circulation data (hold, checkout, etc)",
+      "git_url": "https://github.com/delaram-m/library-database",
+      "name": "Library Database"
+    }
+  ],
+  "jarvis_projects": [
+    {
+      "description": "Wrote scripts to gather data about hardware specifications and resource usage of a Linux cluster",
+      "git_url": "/linux_sql",
+      "name": "Cluster Monitor"
+    },
+    {
+      "description": "Created a database for a country club's data and wrote queries to answer questions regarding the data",
+      "git_url": "/sql",
+      "name": "Cluster Monitor"
+    }
+  ],
+  "name": "Delaram Moradi",
+  "others": [
+    {
+      "bullets": [
+        "Agents and Workflows, by OpenAI Academy, Oct 2026",
+        "AI Fluency: Frameworks \u0026 Foundations, by Anthropic Education, Oct 2026",
+        "Databricks Fundamentals, by Databricks Academy, Oct 2026",
+        "Hands-On Essentials: Data Warehousing Workshop, by Snowflake, Oct 2026",
+        "Getting Started with AWS Cloud Essentials, by AWS, Aug 2026"
+      ],
+      "title": "Certificates"
+    }
+  ],
+  "professional_experience": [
+    {
+      "company": "Jarvis",
+      "description": "Programmed various projects covering concepts like Linux and SQL",
+      "duration": "2026-present",
+      "title": "Technical Consultant"
+    }
+  ],
+  "skills": {
+    "competent": [
+      "MS Power BI",
+      "JavaScript",
+      "HTML/CSS",
+      "Java",
+      "Kotlin",
+      "C/C++"
+    ],
+    "familiar": [
+      "Node.js/Express.js",
+      "Databricks",
+      "AWS",
+      "GCP",
+      "DAX"
+    ],
+    "proficient": [
+      "Python",
+      "RDBMS/SQL",
+      "Snowflake",
+      "Linux/Bash",
+      "Git/GitHub/GitLab",
+      "Agile/Scrum",
+      "Jupyter Notebook"
+    ]
+  },
+  "summary": "University of Waterloo computer science master's alumna with a passion for data and analytics and projects and trainings in database design and implementation, data modeling and warehousing, data visualization and analysis, data science, cloud data platforms, and AI"
+}
