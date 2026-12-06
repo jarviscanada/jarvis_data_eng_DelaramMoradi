@@ -17,7 +17,7 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_DelaramMor
 
 **Cluster Monitor** [[GitHub](https://github.com/jarviscanada/jarvis_data_eng_DelaramMoradi/tree/master/linux_sql)]: Wrote scripts to gather data about hardware specifications and resource usage of a Linux cluster
 
-**Cluster Monitor** [[GitHub](https://github.com/jarviscanada/jarvis_data_eng_DelaramMoradi/tree/master/sql)]: Created a database for a country club's data and wrote queries to answer questions regarding the data
+**RDBMS & SQL** [[GitHub](https://github.com/jarviscanada/jarvis_data_eng_DelaramMoradi/tree/master/sql)]: Created a database for a country club's data and wrote queries to answer questions regarding the data
 
 
 ## Highlighted Projects
