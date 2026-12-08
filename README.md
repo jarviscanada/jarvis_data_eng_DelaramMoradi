@@ -4,7 +4,7 @@ University of Waterloo computer science master's alumna with a passion for data 
 
 ## Skills
 
-**Proficient:** Python, SQL, RDBMS (including PostgreSQL and SQLite), ERD, Snowflake, Version control (including Git, GitHub, GitLab, and Gitflow), Bash, Linux distributions (including Rocky Linux, Ubuntu, and Xubuntu), Microsoft Windows, Microsoft Power BI, Microsoft 365 (including Word, Excel, PowerPoint, Outlook, and Teams), GitHub Copilot, Junie by JetBrains, Claude, Microsoft Copilot, ChatGPT, Li
+**Proficient:** Python, SQL, RDBMS (including PostgreSQL and SQLite), ERD, Snowflake, Version control (including Git, GitHub, GitLab, and Gitflow), Bash, Linux distributions (including Rocky Linux, Ubuntu, and Xubuntu), Microsoft Windows, Microsoft Power BI, Microsoft 365 (including Word, Excel, PowerPoint, Outlook, and Teams), GitHub Copilot, Junie by JetBrains, Claude, Microsoft Copilot, ChatGPT
 
 **Competent:** Python data libraries (including Pandas, NumPy, SciPy, scikit-learn, Matplotlib, and Seaborn), mpi4py, Django, JavaScript, p5.js, ml5.js, HTML, CSS, Java, JUnit, Java Swing, Kotlin, C, C++, Jupyter Notebook, Google Colab, UML
 

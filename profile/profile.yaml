@@ -34,7 +34,6 @@ skills:
     - Claude
     - Microsoft Copilot
     - ChatGPT
-    - Li
   # At least 5 skills
   competent:
     - Python data libraries (including Pandas, NumPy, SciPy, scikit-learn, Matplotlib, and Seaborn)
