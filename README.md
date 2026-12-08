@@ -63,3 +63,13 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_DelaramMor
 - Introduction to Data Analytics for Business, by University of Colorado Boulder on Coursera, 2026
 - Build a Game with an AI Coding Agent, by JetBrains Academy on Coursera, 2026
 - Python for Everybody Specialization, by University of Michigan on Coursera, 2021
+- Playing the Violin
+- Listening to music
+- Dancing to music
+- Reading books
+- Watching movies and series
+- Hanging out with friends
+- Socializing with new people at events
+- Basketball player
+- Competitive gaming
+- Volunteer, ABC Food bank: Ut enim ad minim veniam
