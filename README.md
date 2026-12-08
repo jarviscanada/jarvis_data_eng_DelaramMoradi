@@ -70,6 +70,3 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_DelaramMor
 - Watching movies and series
 - Hanging out with friends
 - Socializing with new people at events
-- Basketball player
-- Competitive gaming
-- Volunteer, ABC Food bank: Ut enim ad minim veniam
