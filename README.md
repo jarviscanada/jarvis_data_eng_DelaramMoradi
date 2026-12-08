@@ -21,7 +21,21 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_DelaramMor
 
 
 ## Highlighted Projects
-**Library Database** [[GitHub](https://github.com/delaram-m/library-database)]: A SQLite relational database for a public library's catalogue data (work, item, copy, contributor, genre, etc) and circulation data (hold, checkout, etc)
+**Video Game Sales Analysis** [[GitHub](https://github.com/delaram-m/video-game-sales-analysis)]: Analyzed a video games sales dataset in Microsoft Excel including pivot tables and charts aiming to address specific business questions
+
+**Library Database** [[GitHub](https://github.com/delaram-m/library-database)]: Designed and implemented a SQLite relational database for a public library's catalogue data (work, item, copy, contributor, genre, etc.) and circulation data (hold, checkout, etc)
+
+**Digital Media Store Analysis** [[GitHub](https://github.com/delaram-m/digital-media-store-analysis)]: Addressed multiple questions about a digital media store are addressed through analyzing data in a SQLite database with SQL queries
+
+**Coffee Vending Machine Sales Report** [[GitHub](https://github.com/delaram-m/coffee-vending-machine-sales-report)]: Addressed specific business questions using a Power BI report for a coffee vending machine sales dataset including line charts, a column chart, a donut chart, and a slicer
+
+**Analysis and Review of the Keyword "Alignment" in AI Conference Papers**: Analyzed and reviewed the appearance of the "Alignment" keyword in papers of several AI Conferences and composed a report to describe the methodology and present statistics and patterns discovered
+
+**Precipitation Forecasting Using Climate Data**: Visualized data and trained some machine learning models on data using scikit-learn and evaluated models' performance
+
+**Exploratory Data Analysis of Employee Absence Data**: Extracted statistics and transformed and visualized data using Python data libraries to conduct exploratory data analysis
+
+**Digital Image Processing Intensity Transformations**: Implemented multiple digital image processing intensity transformations using Python and NumPy
 
 
 ## Professional Experiences
