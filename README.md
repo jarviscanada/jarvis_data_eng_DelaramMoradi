@@ -40,7 +40,11 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_DelaramMor
 
 ## Professional Experiences
 
-**Technical Consultant, Jarvis (2026-present)**: Programmed various projects covering concepts like Linux and SQL
+**Technical Consultant Trainee, Jarvis (2026-present)**: Completed various projects covering concepts including Linux, Bash, and SQL
+
+**Teaching Assistant, University of Waterloo (2024-2026)**: Assisted course instructors through a variety of responsibilities including holding office hours or providing constructive feedback on essays
+
+**Graduate Research Student, University of Waterloo (2024-2026)**: Collaborated with other researchers, including professors and postdocs, to solve problems and co-authored 3 conference papers published in Springer Nature's Lecture Notes in Computer Science
 
 
 ## Education

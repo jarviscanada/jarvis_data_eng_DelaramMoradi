@@ -77,9 +77,21 @@
   "professional_experience": [
     {
       "company": "Jarvis",
-      "description": "Programmed various projects covering concepts like Linux and SQL",
+      "description": "Completed various projects covering concepts including Linux, Bash, and SQL",
       "duration": "2026-present",
-      "title": "Technical Consultant"
+      "title": "Technical Consultant Trainee"
+    },
+    {
+      "company": "University of Waterloo",
+      "description": "Assisted course instructors through a variety of responsibilities including holding office hours or providing constructive feedback on essays",
+      "duration": "2024-2026",
+      "title": "Teaching Assistant"
+    },
+    {
+      "company": "University of Waterloo",
+      "description": "Collaborated with other researchers, including professors and postdocs, to solve problems and co-authored 3 conference papers published in Springer Nature's Lecture Notes in Computer Science",
+      "duration": "2024-2026",
+      "title": "Graduate Research Student"
     }
   ],
   "skills": {

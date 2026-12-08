@@ -166,11 +166,23 @@ highlighted_projects:
 #The description must be more than 25 words. If your experience is not software related, please focus on soft skills and achievements (e.g. team collaboration, problem-solving, improvements, communication).
 professional_experience:
 #  #Write your Jarvis role as a professional experience rather than training.
-  - title: "Technical Consultant"
+  - title: "Technical Consultant Trainee"
     company: "Jarvis"
     duration: "2026-present"
     # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: "Programmed various projects covering concepts like Linux and SQL"
+    description: "Completed various projects covering concepts including Linux, Bash, and SQL"
+  - title: "Teaching Assistant"
+    company: "University of Waterloo"
+    duration: "2024-2026"
+    # The project description must start with an action verb (https://bit.ly/3guO98u)
+    description: "Assisted course instructors through a variety of responsibilities including holding office hours or 
+    providing constructive feedback on essays"
+  - title: "Graduate Research Student"
+    company: "University of Waterloo"
+    duration: "2024-2026"
+    # The project description must start with an action verb (https://bit.ly/3guO98u)
+    description: "Collaborated with other researchers, including professors and postdocs, to solve problems and co-authored
+    3 conference papers published in Springer Nature's Lecture Notes in Computer Science"
 #  - title: "Tutor"
 #    company: "XYZ Company"
 #    duration: "2019"
