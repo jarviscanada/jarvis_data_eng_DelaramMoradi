@@ -5,9 +5,16 @@
         "Was awarded the International Master's Award of Excellence (IMAE)"
       ],
       "degree": "Computer Science Master's",
-      "department": "School of Computer Science",
+      "department": "Cheriton School of Computer Science",
       "duration": "2024-2026",
       "school_name": "University of Waterloo"
+    },
+    {
+      "awards_achievements": null,
+      "degree": "Computer Science Bachelor's",
+      "department": "Department of Mathematics and Computer Science",
+      "duration": "2020-2024",
+      "school_name": "Amirkabir University of Technology (Tehran Polytechnic)"
     }
   ],
   "github_repo_root_url": "https://github.com/jarviscanada/jarvis_data_eng_DelaramMoradi",
