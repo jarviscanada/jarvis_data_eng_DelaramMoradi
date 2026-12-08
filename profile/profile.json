@@ -53,28 +53,49 @@
   ],
   "skills": {
     "competent": [
-      "MS Power BI",
+      "Python data libraries (including Pandas, NumPy, SciPy, scikit-learn, Matplotlib, and Seaborn)",
+      "mpi4py",
+      "Django",
       "JavaScript",
-      "HTML/CSS",
+      "p5.js",
+      "ml5.js",
+      "HTML",
+      "CSS",
       "Java",
+      "JUnit",
+      "Java Swing",
       "Kotlin",
-      "C/C++"
+      "C",
+      "C++",
+      "Jupyter Notebook",
+      "Google Colab",
+      "UML"
     ],
     "familiar": [
-      "Node.js/Express.js",
       "Databricks",
       "AWS",
-      "GCP",
-      "DAX"
+      "React",
+      "Node.js",
+      "Express.js"
     ],
     "proficient": [
       "Python",
-      "RDBMS/SQL",
+      "SQL",
+      "RDBMS (including PostgreSQL and SQLite)",
+      "ERD",
       "Snowflake",
-      "Linux/Bash",
-      "Git/GitHub/GitLab",
-      "Agile/Scrum",
-      "Jupyter Notebook"
+      "Version control (including Git, GitHub, GitLab, and Gitflow)",
+      "Bash",
+      "Linux distributions (including Rocky Linux, Ubuntu, and Xubuntu)",
+      "Microsoft Windows",
+      "Microsoft Power BI",
+      "Microsoft 365 (including Word, Excel, PowerPoint, Outlook, and Teams)",
+      "GitHub Copilot",
+      "Junie by JetBrains",
+      "Claude",
+      "Microsoft Copilot",
+      "ChatGPT",
+      "Li"
     ]
   },
   "summary": "University of Waterloo computer science master's alumna with a passion for data and analytics and projects and trainings in database design and implementation, data modeling and warehousing, data visualization and analysis, data science, cloud data platforms, and AI"
