@@ -211,11 +211,14 @@ others:
   - title: "Certificates"
     #list of items
     bullets:
-      - Agents and Workflows, by OpenAI Academy, Oct 2026
-      - "AI Fluency: Frameworks & Foundations, by Anthropic Education, Oct 2026"
-      - Databricks Fundamentals, by Databricks Academy, Oct 2026
-      - "Hands-On Essentials: Data Warehousing Workshop, by Snowflake, Oct 2026"
-      - Getting Started with AWS Cloud Essentials, by AWS, Aug 2026
+      - Agents and Workflows, by OpenAI Academy, 2026
+      - "AI Fluency: Frameworks & Foundations, by Anthropic Education, 2026"
+      - Databricks Fundamentals, by Databricks Academy, 2026
+      - "Hands-On Essentials: Data Warehousing Workshop, by Snowflake, 2026"
+      - Getting Started with AWS Cloud Essentials, by AWS, 2026
+      - Introduction to Data Analytics for Business, by University of Colorado Boulder on Coursera, 2026
+      - Build a Game with an AI Coding Agent, by JetBrains Academy on Coursera, 2026
+      - Python for Everybody Specialization, by University of Michigan on Coursera, 2021
 #      - "Udacity Machine Learning (2019)"
 #  - title: "Awards"
 #    bullets:
