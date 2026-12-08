@@ -20,14 +20,14 @@
   ],
   "jarvis_projects": [
     {
-      "description": "Wrote scripts to gather data about hardware specifications and resource usage of a Linux cluster",
-      "git_url": "/linux_sql",
-      "name": "Cluster Monitor"
-    },
-    {
       "description": "Created a database for a country club's data and wrote queries to answer questions regarding the data",
       "git_url": "/sql",
-      "name": "RDBMS \u0026 SQL"
+      "name": "RDBMS and SQL"
+    },
+    {
+      "description": "Wrote scripts to gather data regarding hardware specifications and resource usage in Linux cluster",
+      "git_url": "/linux_sql",
+      "name": "Cluster Monitor"
     }
   ],
   "name": "Delaram Moradi",
