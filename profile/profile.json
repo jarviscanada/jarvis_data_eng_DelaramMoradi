@@ -122,7 +122,8 @@
       "C++",
       "Jupyter Notebook",
       "Google Colab",
-      "UML"
+      "UML",
+      "AI tools and coding agents (GitHub Copilot, Junie by JetBrains, Claude, ChatGPT, MS Copilot, Gemini)"
     ],
     "familiar": [
       "Databricks",
@@ -139,15 +140,9 @@
       "Snowflake",
       "Version control (including Git, GitHub, GitLab, and Gitflow)",
       "Bash",
+      "Docker",
       "Linux distributions (including Rocky Linux, Ubuntu, and Xubuntu)",
-      "Microsoft Windows",
-      "Microsoft Power BI",
-      "Microsoft 365 (including Word, Excel, PowerPoint, Outlook, and Teams)",
-      "GitHub Copilot",
-      "Junie by JetBrains",
-      "Claude",
-      "Microsoft Copilot",
-      "ChatGPT"
+      "Microsoft Power BI"
     ]
   },
   "summary": "University of Waterloo computer science master's alumna with a passion for data and analytics and projects and trainings in database design and implementation, data modeling and warehousing, data visualization and analysis, data science, cloud data platforms, and AI"
