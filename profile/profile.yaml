@@ -66,12 +66,12 @@ jarvis_projects:
     git_url: "/sql"
     # The project description allows hiring managers to understand your project and technologies you used(e.g. programming languages, libraries, algorithms, hardware, tools, etc.).
     # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: "Created a database for a country club's data and wrote queries to answer questions regarding the data"
+    description: "Created a database for a country club's data and wrote queries to answer questions regarding the data using PostgreSQL, Docker, SQL, and DBeaver"
   - name: "Cluster Monitor"
     git_url: "/linux_sql"
     # The project description allows hiring managers to understand your project and technologies you used(e.g. programming languages, libraries, algorithms, hardware, tools, etc.).
     # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: "Wrote scripts to gather data regarding hardware specifications and resource usage in Linux cluster"
+    description: "Wrote Bash scripts to gather data regarding hardware specifications and resource usage in a Linux cluster using PostgreSQL, Docker, and Crontab"
 #  - name: "Core Java Apps"
 #    git_url: "/core_java"
 #    description:

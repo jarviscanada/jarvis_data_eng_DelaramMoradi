@@ -15,9 +15,9 @@ University of Waterloo computer science master's alumna with a passion for data 
 Project source code: [https://github.com/jarviscanada/jarvis_data_eng_DelaramMoradi](https://github.com/jarviscanada/jarvis_data_eng_DelaramMoradi)
 
 
-**RDBMS and SQL** [[GitHub](https://github.com/jarviscanada/jarvis_data_eng_DelaramMoradi/tree/master/sql)]: Created a database for a country club's data and wrote queries to answer questions regarding the data
+**RDBMS and SQL** [[GitHub](https://github.com/jarviscanada/jarvis_data_eng_DelaramMoradi/tree/master/sql)]: Created a database for a country club's data and wrote queries to answer questions regarding the data using PostgreSQL, Docker, SQL, and DBeaver
 
-**Cluster Monitor** [[GitHub](https://github.com/jarviscanada/jarvis_data_eng_DelaramMoradi/tree/master/linux_sql)]: Wrote scripts to gather data regarding hardware specifications and resource usage in Linux cluster
+**Cluster Monitor** [[GitHub](https://github.com/jarviscanada/jarvis_data_eng_DelaramMoradi/tree/master/linux_sql)]: Wrote Bash scripts to gather data regarding hardware specifications and resource usage in a Linux cluster using PostgreSQL, Docker, and Crontab
 
 
 ## Highlighted Projects
