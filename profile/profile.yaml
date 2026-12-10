@@ -126,20 +126,20 @@ highlighted_projects:
 
   - name: "Analysis and Review of the Keyword \"Alignment\" in AI Conference Papers"
     #URL is optional
-    #git_url: "https://github.com/delaram-m/coffee-vending-machine-sales-report"
+    #git_url:
     # The project description must start with an action verb (https://bit.ly/3guO98u)
     description: "Analyzed and reviewed the appearance of the \"Alignment\" keyword in papers of several AI Conferences
                   and composed a report to describe the methodology and present statistics and patterns discovered"
 
   - name: "Precipitation Forecasting Using Climate Data"
     #URL is optional
-    #git_url: "https://github.com/delaram-m/coffee-vending-machine-sales-report"
+    #git_url:
     # The project description must start with an action verb (https://bit.ly/3guO98u)
     description: "Visualized data and trained some machine learning models on data using scikit-learn and evaluated models' performance"
 
   - name: "Exploratory Data Analysis of Employee Absence Data"
     #URL is optional
-    #git_url: "https://github.com/delaram-m/coffee-vending-machine-sales-report"
+    #git_url:
     # The project description must start with an action verb (https://bit.ly/3guO98u)
     description: "Extracted statistics and transformed and visualized data using Python data libraries to conduct exploratory data analysis"
 
