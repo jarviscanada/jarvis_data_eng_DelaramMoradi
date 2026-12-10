@@ -30,7 +30,7 @@
       "name": "Library Database"
     },
     {
-      "description": "Addressed multiple questions about a digital media store are addressed through analyzing data in a SQLite database with SQL queries",
+      "description": "Addressed multiple questions about a digital media store through analyzing data in a SQLite database with SQL queries",
       "git_url": "https://github.com/delaram-m/digital-media-store-analysis",
       "name": "Digital Media Store Analysis"
     },

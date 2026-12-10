@@ -116,7 +116,7 @@ highlighted_projects:
     #URL is optional
     git_url: "https://github.com/delaram-m/digital-media-store-analysis"
     # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: "Addressed multiple questions about a digital media store are addressed through analyzing data in a SQLite database with SQL queries"
+    description: "Addressed multiple questions about a digital media store through analyzing data in a SQLite database with SQL queries"
 
   - name: "Coffee Vending Machine Sales Report"
     #URL is optional
