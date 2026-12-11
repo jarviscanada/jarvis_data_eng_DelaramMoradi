@@ -200,14 +200,14 @@ professional_experience:
 education: 
   - school_name: "University of Waterloo"
     duration: "2024-2026"
-    degree: "Computer Science Master's"
+    degree: "Master of Mathematics in Computer Science"
     department: "Cheriton School of Computer Science"
     # optional
     awards_achievements: 
       - Was awarded the International Master's Award of Excellence (IMAE)
   - school_name: "Amirkabir University of Technology (Tehran Polytechnic)"
     duration: "2020-2024"
-    degree: "Computer Science Bachelor's"
+    degree: "Bachelor's Degree in Computer Science"
     department: "Department of Mathematics and Computer Science"
     awards_achievements:
 

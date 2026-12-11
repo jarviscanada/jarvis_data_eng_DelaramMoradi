@@ -40,10 +40,10 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_DelaramMor
 
 
 ## Education
-**University of Waterloo (2024-2026)**, Computer Science Master's, Cheriton School of Computer Science
+**University of Waterloo (2024-2026)**, Master of Mathematics in Computer Science, Cheriton School of Computer Science
 - Was awarded the International Master's Award of Excellence (IMAE)
 
-**Amirkabir University of Technology (Tehran Polytechnic) (2020-2024)**, Computer Science Bachelor's, Department of Mathematics and Computer Science
+**Amirkabir University of Technology (Tehran Polytechnic) (2020-2024)**, Bachelor's Degree in Computer Science, Department of Mathematics and Computer Science
 
 
 ## Miscellaneous
