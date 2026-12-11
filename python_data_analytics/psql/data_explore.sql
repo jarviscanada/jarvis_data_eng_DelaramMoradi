@@ -1,4 +1,4 @@
--- Show table schema 
+-- Inspect the table schema
 \d+ retail;
 
 -- Show first 10 rows
