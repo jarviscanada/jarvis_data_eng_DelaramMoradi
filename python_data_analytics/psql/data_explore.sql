@@ -1,7 +1,7 @@
 -- Inspect the table schema
 \d+ retail;
 
--- Show first 10 rows
+-- Q1: Show first 10 rows
 SELECT * FROM retail limit 10;
 
 -- Check # of records
