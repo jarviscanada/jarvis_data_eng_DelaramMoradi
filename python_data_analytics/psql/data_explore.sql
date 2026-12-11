@@ -34,3 +34,21 @@ SELECT
 FROM
     retail;
 
+-- Q6: Calculate average invoice amount excluding invoices with a negative amount (e.g. canceled orders have negative amount)
+SELECT
+    AVG(invoice_amount)
+FROM
+    (
+        SELECT
+            invoice_no,
+            SUM(quantity * unit_price) AS invoice_amount
+        FROM
+            retail
+        GROUP BY
+            invoice_no
+        HAVING
+            SUM(quantity * unit_price) > 0
+    ) AS invoice_amounts;
+
+
+
