@@ -15,6 +15,9 @@ SELECT
 FROM
     retail;
 
--- number of clients (e.g. unique client ID)
-YOUR QUERY GOES HERE
+-- Q3: number of clients (e.g. unique client ID)
+SELECT
+    COUNT(DISTINCT customer_id)
+FROM
+    retail;
 
