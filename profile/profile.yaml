@@ -162,10 +162,12 @@ highlighted_projects:
 professional_experience:
 #  #Write your Jarvis role as a professional experience rather than training.
   - title: "Technical Consultant Trainee"
-    company: "Jarvis"
+    company: "Jarvis Consulting Group"
     duration: "2026-present"
     # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: "Completed various projects covering concepts including Linux, Bash, and SQL"
+    description: "Completed various projects including a project for gathering data regarding hardware specifications and
+    resource usage in a Linux cluster using PostgreSQL, Docker, and Crontab, and a project for creating a database for a
+    country club's data and writing queries to answer questions regarding the data using PostgreSQL, Docker, SQL, and DBeaver "
   - title: "Graduate Research Student"
     company: "University of Waterloo"
     duration: "2024-2026"

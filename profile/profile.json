@@ -86,8 +86,8 @@
   ],
   "professional_experience": [
     {
-      "company": "Jarvis",
-      "description": "Completed various projects covering concepts including Linux, Bash, and SQL",
+      "company": "Jarvis Consulting Group",
+      "description": "Completed various projects including a project for gathering data regarding hardware specifications and resource usage in a Linux cluster using PostgreSQL, Docker, and Crontab, and a project for creating a database for a country club's data and writing queries to answer questions regarding the data using PostgreSQL, Docker, SQL, and DBeaver ",
       "duration": "2026-present",
       "title": "Technical Consultant Trainee"
     },

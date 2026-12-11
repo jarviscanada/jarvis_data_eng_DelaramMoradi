@@ -40,7 +40,7 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_DelaramMor
 
 ## Professional Experiences
 
-**Technical Consultant Trainee, Jarvis (2026-present)**: Completed various projects covering concepts including Linux, Bash, and SQL
+**Technical Consultant Trainee, Jarvis Consulting Group (2026-present)**: Completed various projects including a project for gathering data regarding hardware specifications and resource usage in a Linux cluster using PostgreSQL, Docker, and Crontab, and a project for creating a database for a country club's data and writing queries to answer questions regarding the data using PostgreSQL, Docker, SQL, and DBeaver 
 
 **Graduate Research Student, University of Waterloo (2024-2026)**: Provided progress reports and independently defined and planned tasks on a weekly basis, wrote Python code that generates CSV or TXT data to explore patterns and bounds, collaborated with other researchers, including professors and postdocs, to solve problems, and co-authored 3 conference papers published in Springer Nature's Lecture Notes in Computer Science
 
