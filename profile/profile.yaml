@@ -1,0 +1,236 @@
+# Preferred name (Characters only)
+name: "Delaram Moradi"
+# Your GitHub repo root URL
+github_repo_root_url: https://github.com/jarviscanada/jarvis_data_eng_DelaramMoradi
+
+
+
+# Introduce yourself, your academic and professional background.
+# What excites you about the software industry and your passion. At least 80 words
+summary: "University of Waterloo computer science master's alumna with a passion for data and analytics,
+now at Jarvis Consulting Group focusing on data engineering,
+with a background covering projects and trainings in relational database design and implementation,
+data modeling and warehousing, data visualization and analysis using Python, SQL, Excel, and Power BI, data science,
+data and computing platforms including Snowflake, Databricks, AWS, and MS Azure, and AI agents and workflows"
+
+
+
+# Group your skills by level.
+# Your skills can be anything software related (e.g. language, frameworks, methodologies, software, etc.).
+skills:
+  # At least 5 skills
+  proficient:
+    - Python
+    - SQL
+    - RDBMS (including PostgreSQL and SQLite)
+    - ERD
+    - Snowflake
+    - Microsoft Azure
+    - Version control (including Git, GitHub, GitLab, and Gitflow)
+    - Bash
+    - Docker
+    - Linux distributions (including Rocky Linux, Ubuntu, and Xubuntu)
+    - Microsoft Power BI
+  # At least 5 skills
+  competent:
+    - Python data libraries (including Pandas, NumPy, SciPy, scikit-learn, Matplotlib, and Seaborn)
+    - mpi4py
+    - Django
+    - JavaScript
+    - p5.js
+    - ml5.js
+    - HTML
+    - CSS
+    - Java
+    - JUnit
+    - Java Swing
+    - Kotlin
+    - C
+    - C++
+    - Jupyter Notebook
+    - Google Colab
+    - UML
+    - AI tools and coding agents (GitHub Copilot, Junie by JetBrains, Claude, ChatGPT, MS Copilot, Gemini)
+  # At least 5 skills
+  familiar:
+    - Databricks
+    - AWS
+    - React
+    - Node.js
+    - Express.js
+
+
+
+
+
+# List of Jarvis projects
+jarvis_projects:
+  - name: "RDBMS and SQL"
+    git_url: "/sql"
+    # The project description allows hiring managers to understand your project and technologies you used(e.g. programming languages, libraries, algorithms, hardware, tools, etc.).
+    # The project description must start with an action verb (https://bit.ly/3guO98u)
+    description: "Created a database for a country club's data and wrote queries to answer questions regarding the data using PostgreSQL, Docker, SQL, and DBeaver"
+  - name: "Cluster Monitor"
+    git_url: "/linux_sql"
+    # The project description allows hiring managers to understand your project and technologies you used(e.g. programming languages, libraries, algorithms, hardware, tools, etc.).
+    # The project description must start with an action verb (https://bit.ly/3guO98u)
+    description: "Wrote Bash scripts to gather data regarding hardware specifications and resource usage in a Linux cluster using PostgreSQL, Docker, and Crontab"
+#  - name: "Core Java Apps"
+#    git_url: "/core_java"
+#    description:
+#      - "Twitter App: Curabitur laoreet tristique leo, eget suscipit nisi. Sed in sodales ex. Maecenas vitae tincidunt dui, et eleifend quam."
+#      - "JDBC App: Curabitur laoreet tristique leo, eget suscipit nisi. Sed in sodales ex. Maecenas vitae tincidunt dui, et eleifend quam."
+#      - "Grep App: Curabitur laoreet tristique leo, eget suscipit nisi. Sed in sodales ex. Maecenas vitae tincidunt dui, et eleifend quam."
+#  - name: "Springboot App"
+#    git_url: "/springboot"
+#    description: ""
+#  - name: "Python Data Analytics"
+#    git_url: "/python_data_anlytics"
+#    description: ""
+#  - name: "Hadoop"
+#    git_url: "/hadoop"
+#    description: ""
+#  - name: "Spark"
+#    git_url: "/spark"
+#    description: ""
+#  - name: "Cloud/DevOps"
+#    git_url: "/cloud_devops"
+#    description: ""
+
+
+
+# List of personal or academic projects
+# Feel free to add more projects
+highlighted_projects:
+
+  - name: "Library Database"
+    #URL is optional
+    git_url: "https://github.com/delaram-m/library-database"
+    # The project description must start with an action verb (https://bit.ly/3guO98u)
+    description: "Designed and implemented a SQLite relational database for a public library's catalogue data (work, item, copy, contributor, genre, etc.) and circulation data (hold, checkout, etc)"
+
+    #project name
+  - name: "Video Game Sales Analysis"
+    #URL is optional
+    git_url: "https://github.com/delaram-m/video-game-sales-analysis"
+    # The project description must start with an action verb (https://bit.ly/3guO98u)
+    description: "Analyzed a video games sales dataset in Microsoft Excel including pivot tables and charts aiming to address specific business questions"
+
+#
+#  - name: "Digital Media Store Analysis"
+#    #URL is optional
+#    git_url: "https://github.com/delaram-m/digital-media-store-analysis"
+#    # The project description must start with an action verb (https://bit.ly/3guO98u)
+#    description: "Addressed multiple questions about a digital media store through analyzing data in a SQLite database with SQL queries"
+
+  - name: "Coffee Vending Machine Sales Report"
+    #URL is optional
+    git_url: "https://github.com/delaram-m/coffee-vending-machine-sales-report"
+    # The project description must start with an action verb (https://bit.ly/3guO98u)
+    description: "Addressed specific business questions using a Power BI report for a coffee vending machine sales dataset including line charts, a column chart, a donut chart, and a slicer"
+
+#  - name: "Analysis and Review of the Keyword \"Alignment\" in AI Conference Papers"
+#    #URL is optional
+#    #git_url:
+#    # The project description must start with an action verb (https://bit.ly/3guO98u)
+#    description: "Analyzed and reviewed the appearance of the \"Alignment\" keyword in papers of several AI Conferences
+#                  and composed a report to describe the methodology and present statistics and patterns discovered"
+
+  - name: "Precipitation Forecasting Using Climate Data"
+    #URL is optional
+    #git_url:
+    # The project description must start with an action verb (https://bit.ly/3guO98u)
+    description: "Visualized data and trained some machine learning models on data using scikit-learn and evaluated models' performance"
+
+#  - name: "Exploratory Data Analysis of Employee Absence Data"
+#    #URL is optional
+#    #git_url:
+#    # The project description must start with an action verb (https://bit.ly/3guO98u)
+#    description: "Extracted statistics and transformed and visualized data using Python data libraries to conduct exploratory data analysis"
+
+#  - name: "Digital Image Processing Intensity Transformations"
+#    #URL is optional
+#    #git_url: "https://github.com/delaram-m/intensity-transformation"
+#    # The project description must start with an action verb (https://bit.ly/3guO98u)
+#    description: "Implemented multiple digital image processing intensity transformations using Python and NumPy"
+
+
+#  - name: "Machine Learning"
+#    git_url:
+#    description: Suspendisse a tincidunt odio. Suspendisse posuere luctus aliquet. Quisque magna tellus, tempor vitae arcu sed, volutpat scelerisque lacus. Aliquam varius pulvinar dapibus. Ut a tincidunt sem. Aenean sollicitudin fringilla erat ut imperdiet. Phasellus fermentum, enim vitae laoreet elementum, eros nisl hendrerit lorem.
+
+
+
+#List of professional experience
+#The job description allows hiring managers to understand your job and the technologies you used(e.g. programming languages, libraries, algorithms, hardware, tools, etc.).
+#The description must be more than 25 words. If your experience is not software related, please focus on soft skills and achievements (e.g. team collaboration, problem-solving, improvements, communication).
+professional_experience:
+#  #Write your Jarvis role as a professional experience rather than training.
+  - title: "Technical Consultant Trainee"
+    company: "Jarvis Consulting Group"
+    duration: "2026-present"
+    # The project description must start with an action verb (https://bit.ly/3guO98u)
+    description: "Completed various projects including a project for gathering data regarding hardware specifications and
+    resource usage in a Linux cluster using PostgreSQL, Docker, and Crontab, and a project for creating a database for a
+    country club's data and writing queries to answer questions regarding the data using PostgreSQL, Docker, SQL, and DBeaver "
+  - title: "Graduate Research Student"
+    company: "University of Waterloo"
+    duration: "2024-2026"
+    # The project description must start with an action verb (https://bit.ly/3guO98u)
+    description: "Provided progress reports and independently defined and planned tasks on a weekly basis,
+     wrote Python code that generates CSV or TXT data to explore patterns and bounds,
+     collaborated with other researchers, including professors and postdocs, to solve problems, and
+     co-authored 3 conference papers published in Springer Nature's Lecture Notes in Computer Science"
+  - title: "Teaching Assistant"
+    company: "University of Waterloo"
+    duration: "2024-2026"
+    # The project description must start with an action verb (https://bit.ly/3guO98u)
+    description: "Held office hours to respond to student questions and guide them in problem-solving,
+    developed marking schemes collaboratively to ensure grading consistency,
+    provided constructive feedback on essays to help students improve their writing and critical thinking,
+    and marked assignments and exams, and provided constructive feedback on them to students"
+#  - title: "Tutor"
+#    company: "XYZ Company"
+#    duration: "2019"
+#    description: "Donec mattis sed justo et sagittis. Vestibulum lacinia nulla ipsum. Curabitur imperdiet nibh vitae leo lacinia laoreet. Nullam accumsan, lectus ut maximus ultricies, augue justo egestas mi, vel bibendum felis."
+
+
+
+#List of edcuation
+education: 
+  - school_name: "University of Waterloo"
+    duration: "2024-2026"
+    degree: "Master of Mathematics in Computer Science"
+    department: "Cheriton School of Computer Science"
+    # optional
+    awards_achievements: 
+      - Was awarded the International Master's Award of Excellence (IMAE)
+  - school_name: "Amirkabir University of Technology (Tehran Polytechnic)"
+    duration: "2020-2024"
+    degree: "Bachelor's Degree in Computer Science"
+    department: "Department of Mathematics and Computer Science"
+    awards_achievements:
+
+##Optional section
+others:
+    #category
+  - title: "Certificates"
+    #list of items
+    bullets:
+      - Agents and Workflows, by OpenAI Academy, 2026
+      - "AI Fluency: Frameworks & Foundations, by Anthropic Education, 2026"
+      - Databricks Fundamentals, by Databricks Academy, 2026
+      - "Hands-On Essentials: Data Warehousing Workshop, by Snowflake, 2026"
+      - Getting Started with AWS Cloud Essentials, by AWS, 2026
+      - Introduction to Data Analytics for Business, by University of Colorado Boulder on Coursera, 2026
+      - Build a Game with an AI Coding Agent, by JetBrains Academy on Coursera, 2026
+      - Python for Everybody Specialization, by University of Michigan on Coursera, 2021
+#      - "Udacity Machine Learning (2019)"
+#  - title: "Awards"
+#    bullets:
+#      - "Winner"
+#  - title: "Activities/Hobbies"
+#    bullets:
+#      - "Basketball player"
+#      - "Competitive gaming"
+#      - "Volunteer, ABC Food bank: Ut enim ad minim veniam"
