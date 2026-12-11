@@ -44,7 +44,7 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_DelaramMor
 
 **Graduate Research Student, University of Waterloo (2024-2026)**: Provided progress reports and independently defined and planned tasks on a weekly basis, wrote Python code that generates CSV or TXT data to explore patterns and bounds, collaborated with other researchers, including professors and postdocs, to solve problems, and co-authored 3 conference papers published in Springer Nature's Lecture Notes in Computer Science
 
-**Teaching Assistant, University of Waterloo (2024-2026)**: Assisted course instructors through a variety of responsibilities including holding office hours or providing constructive feedback on essays
+**Teaching Assistant, University of Waterloo (2024-2026)**: Held office hours to respond to student questions and guide them in problem-solving, developed marking schemes collaboratively to ensure grading consistency, provided constructive feedback on essays to help students improve their writing and critical thinking, and marked assignments and exams, and provided constructive feedback on them to students
 
 
 ## Education
