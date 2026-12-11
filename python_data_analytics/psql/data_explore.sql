@@ -2,7 +2,12 @@
 \d+ retail;
 
 -- Q1: Show first 10 rows
-SELECT * FROM retail limit 10;
+SELECT
+    *
+FROM
+    retail
+        limit
+    10;
 
 -- Check # of records
 YOUR QUERY GOES HERE
