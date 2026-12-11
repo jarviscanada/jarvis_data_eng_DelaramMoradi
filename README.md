@@ -42,9 +42,9 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_DelaramMor
 
 **Technical Consultant Trainee, Jarvis (2026-present)**: Completed various projects covering concepts including Linux, Bash, and SQL
 
-**Teaching Assistant, University of Waterloo (2024-2026)**: Assisted course instructors through a variety of responsibilities including holding office hours or providing constructive feedback on essays
+**Graduate Research Student, University of Waterloo (2024-2026)**: Provided progress reports and independently defined and planned tasks on a weekly basis, wrote Python code that generates CSV or TXT data to explore patterns and bounds, collaborated with other researchers, including professors and postdocs, to solve problems, and co-authored 3 conference papers published in Springer Nature's Lecture Notes in Computer Science
 
-**Graduate Research Student, University of Waterloo (2024-2026)**: Collaborated with other researchers, including professors and postdocs, to solve problems and co-authored 3 conference papers published in Springer Nature's Lecture Notes in Computer Science
+**Teaching Assistant, University of Waterloo (2024-2026)**: Assisted course instructors through a variety of responsibilities including holding office hours or providing constructive feedback on essays
 
 
 ## Education

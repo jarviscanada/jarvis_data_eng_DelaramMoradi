@@ -166,18 +166,20 @@ professional_experience:
     duration: "2026-present"
     # The project description must start with an action verb (https://bit.ly/3guO98u)
     description: "Completed various projects covering concepts including Linux, Bash, and SQL"
+  - title: "Graduate Research Student"
+    company: "University of Waterloo"
+    duration: "2024-2026"
+    # The project description must start with an action verb (https://bit.ly/3guO98u)
+    description: "Provided progress reports and independently defined and planned tasks on a weekly basis,
+     wrote Python code that generates CSV or TXT data to explore patterns and bounds,
+     collaborated with other researchers, including professors and postdocs, to solve problems, and
+     co-authored 3 conference papers published in Springer Nature's Lecture Notes in Computer Science"
   - title: "Teaching Assistant"
     company: "University of Waterloo"
     duration: "2024-2026"
     # The project description must start with an action verb (https://bit.ly/3guO98u)
     description: "Assisted course instructors through a variety of responsibilities including holding office hours or 
     providing constructive feedback on essays"
-  - title: "Graduate Research Student"
-    company: "University of Waterloo"
-    duration: "2024-2026"
-    # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: "Collaborated with other researchers, including professors and postdocs, to solve problems and co-authored
-    3 conference papers published in Springer Nature's Lecture Notes in Computer Science"
 #  - title: "Tutor"
 #    company: "XYZ Company"
 #    duration: "2019"
