@@ -1,0 +1,154 @@
+{
+  "education": [
+    {
+      "awards_achievements": [
+        "Was awarded the International Master's Award of Excellence (IMAE)"
+      ],
+      "degree": "Computer Science Master's",
+      "department": "Cheriton School of Computer Science",
+      "duration": "2024-2026",
+      "school_name": "University of Waterloo"
+    },
+    {
+      "awards_achievements": null,
+      "degree": "Computer Science Bachelor's",
+      "department": "Department of Mathematics and Computer Science",
+      "duration": "2020-2024",
+      "school_name": "Amirkabir University of Technology (Tehran Polytechnic)"
+    }
+  ],
+  "github_repo_root_url": "https://github.com/jarviscanada/jarvis_data_eng_DelaramMoradi",
+  "highlighted_projects": [
+    {
+      "description": "Analyzed a video games sales dataset in Microsoft Excel including pivot tables and charts aiming to address specific business questions",
+      "git_url": "https://github.com/delaram-m/video-game-sales-analysis",
+      "name": "Video Game Sales Analysis"
+    },
+    {
+      "description": "Designed and implemented a SQLite relational database for a public library's catalogue data (work, item, copy, contributor, genre, etc.) and circulation data (hold, checkout, etc)",
+      "git_url": "https://github.com/delaram-m/library-database",
+      "name": "Library Database"
+    },
+    {
+      "description": "Addressed multiple questions about a digital media store are addressed through analyzing data in a SQLite database with SQL queries",
+      "git_url": "https://github.com/delaram-m/digital-media-store-analysis",
+      "name": "Digital Media Store Analysis"
+    },
+    {
+      "description": "Addressed specific business questions using a Power BI report for a coffee vending machine sales dataset including line charts, a column chart, a donut chart, and a slicer",
+      "git_url": "https://github.com/delaram-m/coffee-vending-machine-sales-report",
+      "name": "Coffee Vending Machine Sales Report"
+    },
+    {
+      "description": "Analyzed and reviewed the appearance of the \"Alignment\" keyword in papers of several AI Conferences and composed a report to describe the methodology and present statistics and patterns discovered",
+      "name": "Analysis and Review of the Keyword \"Alignment\" in AI Conference Papers"
+    },
+    {
+      "description": "Visualized data and trained some machine learning models on data using scikit-learn and evaluated models' performance",
+      "name": "Precipitation Forecasting Using Climate Data"
+    },
+    {
+      "description": "Extracted statistics and transformed and visualized data using Python data libraries to conduct exploratory data analysis",
+      "name": "Exploratory Data Analysis of Employee Absence Data"
+    },
+    {
+      "description": "Implemented multiple digital image processing intensity transformations using Python and NumPy",
+      "name": "Digital Image Processing Intensity Transformations"
+    }
+  ],
+  "jarvis_projects": [
+    {
+      "description": "Created a database for a country club's data and wrote queries to answer questions regarding the data",
+      "git_url": "/sql",
+      "name": "RDBMS and SQL"
+    },
+    {
+      "description": "Wrote scripts to gather data regarding hardware specifications and resource usage in Linux cluster",
+      "git_url": "/linux_sql",
+      "name": "Cluster Monitor"
+    }
+  ],
+  "name": "Delaram Moradi",
+  "others": [
+    {
+      "bullets": [
+        "Agents and Workflows, by OpenAI Academy, 2026",
+        "AI Fluency: Frameworks \u0026 Foundations, by Anthropic Education, 2026",
+        "Databricks Fundamentals, by Databricks Academy, 2026",
+        "Hands-On Essentials: Data Warehousing Workshop, by Snowflake, 2026",
+        "Getting Started with AWS Cloud Essentials, by AWS, 2026",
+        "Introduction to Data Analytics for Business, by University of Colorado Boulder on Coursera, 2026",
+        "Build a Game with an AI Coding Agent, by JetBrains Academy on Coursera, 2026",
+        "Python for Everybody Specialization, by University of Michigan on Coursera, 2021"
+      ],
+      "title": "Certificates"
+    }
+  ],
+  "professional_experience": [
+    {
+      "company": "Jarvis",
+      "description": "Completed various projects covering concepts including Linux, Bash, and SQL",
+      "duration": "2026-present",
+      "title": "Technical Consultant Trainee"
+    },
+    {
+      "company": "University of Waterloo",
+      "description": "Assisted course instructors through a variety of responsibilities including holding office hours or providing constructive feedback on essays",
+      "duration": "2024-2026",
+      "title": "Teaching Assistant"
+    },
+    {
+      "company": "University of Waterloo",
+      "description": "Collaborated with other researchers, including professors and postdocs, to solve problems and co-authored 3 conference papers published in Springer Nature's Lecture Notes in Computer Science",
+      "duration": "2024-2026",
+      "title": "Graduate Research Student"
+    }
+  ],
+  "skills": {
+    "competent": [
+      "Python data libraries (including Pandas, NumPy, SciPy, scikit-learn, Matplotlib, and Seaborn)",
+      "mpi4py",
+      "Django",
+      "JavaScript",
+      "p5.js",
+      "ml5.js",
+      "HTML",
+      "CSS",
+      "Java",
+      "JUnit",
+      "Java Swing",
+      "Kotlin",
+      "C",
+      "C++",
+      "Jupyter Notebook",
+      "Google Colab",
+      "UML"
+    ],
+    "familiar": [
+      "Databricks",
+      "AWS",
+      "React",
+      "Node.js",
+      "Express.js"
+    ],
+    "proficient": [
+      "Python",
+      "SQL",
+      "RDBMS (including PostgreSQL and SQLite)",
+      "ERD",
+      "Snowflake",
+      "Version control (including Git, GitHub, GitLab, and Gitflow)",
+      "Bash",
+      "Linux distributions (including Rocky Linux, Ubuntu, and Xubuntu)",
+      "Microsoft Windows",
+      "Microsoft Power BI",
+      "Microsoft 365 (including Word, Excel, PowerPoint, Outlook, and Teams)",
+      "GitHub Copilot",
+      "Junie by JetBrains",
+      "Claude",
+      "Microsoft Copilot",
+      "ChatGPT"
+    ]
+  },
+  "summary": "University of Waterloo computer science master's alumna with a passion for data and analytics and projects and trainings in database design and implementation, data modeling and warehousing, data visualization and analysis, data science, cloud data platforms, and AI"
+}

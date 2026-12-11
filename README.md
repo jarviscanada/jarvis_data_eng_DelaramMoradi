@@ -1,4 +1,65 @@
-# Jarvis Data Engineering Training
+# Delaram Moradi . Jarvis Consulting
 
-1. Linux Cluster Monitoring Agent (Linux and SQL) - Completed
-2. RDBMS and SQL - Completed
+University of Waterloo computer science master's alumna with a passion for data and analytics and projects and trainings in database design and implementation, data modeling and warehousing, data visualization and analysis, data science, cloud data platforms, and AI
+
+## Skills
+
+**Proficient:** Python, SQL, RDBMS (including PostgreSQL and SQLite), ERD, Snowflake, Version control (including Git, GitHub, GitLab, and Gitflow), Bash, Linux distributions (including Rocky Linux, Ubuntu, and Xubuntu), Microsoft Windows, Microsoft Power BI, Microsoft 365 (including Word, Excel, PowerPoint, Outlook, and Teams), GitHub Copilot, Junie by JetBrains, Claude, Microsoft Copilot, ChatGPT
+
+**Competent:** Python data libraries (including Pandas, NumPy, SciPy, scikit-learn, Matplotlib, and Seaborn), mpi4py, Django, JavaScript, p5.js, ml5.js, HTML, CSS, Java, JUnit, Java Swing, Kotlin, C, C++, Jupyter Notebook, Google Colab, UML
+
+**Familiar:** Databricks, AWS, React, Node.js, Express.js
+
+## Jarvis Projects
+
+Project source code: [https://github.com/jarviscanada/jarvis_data_eng_DelaramMoradi](https://github.com/jarviscanada/jarvis_data_eng_DelaramMoradi)
+
+
+**RDBMS and SQL** [[GitHub](https://github.com/jarviscanada/jarvis_data_eng_DelaramMoradi/tree/master/sql)]: Created a database for a country club's data and wrote queries to answer questions regarding the data
+
+**Cluster Monitor** [[GitHub](https://github.com/jarviscanada/jarvis_data_eng_DelaramMoradi/tree/master/linux_sql)]: Wrote scripts to gather data regarding hardware specifications and resource usage in Linux cluster
+
+
+## Highlighted Projects
+**Video Game Sales Analysis** [[GitHub](https://github.com/delaram-m/video-game-sales-analysis)]: Analyzed a video games sales dataset in Microsoft Excel including pivot tables and charts aiming to address specific business questions
+
+**Library Database** [[GitHub](https://github.com/delaram-m/library-database)]: Designed and implemented a SQLite relational database for a public library's catalogue data (work, item, copy, contributor, genre, etc.) and circulation data (hold, checkout, etc)
+
+**Digital Media Store Analysis** [[GitHub](https://github.com/delaram-m/digital-media-store-analysis)]: Addressed multiple questions about a digital media store are addressed through analyzing data in a SQLite database with SQL queries
+
+**Coffee Vending Machine Sales Report** [[GitHub](https://github.com/delaram-m/coffee-vending-machine-sales-report)]: Addressed specific business questions using a Power BI report for a coffee vending machine sales dataset including line charts, a column chart, a donut chart, and a slicer
+
+**Analysis and Review of the Keyword "Alignment" in AI Conference Papers**: Analyzed and reviewed the appearance of the "Alignment" keyword in papers of several AI Conferences and composed a report to describe the methodology and present statistics and patterns discovered
+
+**Precipitation Forecasting Using Climate Data**: Visualized data and trained some machine learning models on data using scikit-learn and evaluated models' performance
+
+**Exploratory Data Analysis of Employee Absence Data**: Extracted statistics and transformed and visualized data using Python data libraries to conduct exploratory data analysis
+
+**Digital Image Processing Intensity Transformations**: Implemented multiple digital image processing intensity transformations using Python and NumPy
+
+
+## Professional Experiences
+
+**Technical Consultant Trainee, Jarvis (2026-present)**: Completed various projects covering concepts including Linux, Bash, and SQL
+
+**Teaching Assistant, University of Waterloo (2024-2026)**: Assisted course instructors through a variety of responsibilities including holding office hours or providing constructive feedback on essays
+
+**Graduate Research Student, University of Waterloo (2024-2026)**: Collaborated with other researchers, including professors and postdocs, to solve problems and co-authored 3 conference papers published in Springer Nature's Lecture Notes in Computer Science
+
+
+## Education
+**University of Waterloo (2024-2026)**, Computer Science Master's, Cheriton School of Computer Science
+- Was awarded the International Master's Award of Excellence (IMAE)
+
+**Amirkabir University of Technology (Tehran Polytechnic) (2020-2024)**, Computer Science Bachelor's, Department of Mathematics and Computer Science
+
+
+## Miscellaneous
+- Agents and Workflows, by OpenAI Academy, 2026
+- AI Fluency: Frameworks & Foundations, by Anthropic Education, 2026
+- Databricks Fundamentals, by Databricks Academy, 2026
+- Hands-On Essentials: Data Warehousing Workshop, by Snowflake, 2026
+- Getting Started with AWS Cloud Essentials, by AWS, 2026
+- Introduction to Data Analytics for Business, by University of Colorado Boulder on Coursera, 2026
+- Build a Game with an AI Coding Agent, by JetBrains Academy on Coursera, 2026
+- Python for Everybody Specialization, by University of Michigan on Coursera, 2021
