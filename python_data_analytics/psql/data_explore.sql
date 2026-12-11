@@ -21,3 +21,10 @@ SELECT
 FROM
     retail;
 
+-- Q4: invoice date range (e.g. max/min dates)
+SELECT
+    MAX(invoice_date),
+    MIN(invoice_date)
+FROM
+    retail;
+
