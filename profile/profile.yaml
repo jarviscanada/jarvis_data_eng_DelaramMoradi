@@ -99,12 +99,6 @@ jarvis_projects:
 # List of personal or academic projects
 # Feel free to add more projects
 highlighted_projects:
-    #project name
-  - name: "Video Game Sales Analysis"
-    #URL is optional
-    git_url: "https://github.com/delaram-m/video-game-sales-analysis"
-    # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: "Analyzed a video games sales dataset in Microsoft Excel including pivot tables and charts aiming to address specific business questions"
 
   - name: "Library Database"
     #URL is optional
@@ -112,11 +106,19 @@ highlighted_projects:
     # The project description must start with an action verb (https://bit.ly/3guO98u)
     description: "Designed and implemented a SQLite relational database for a public library's catalogue data (work, item, copy, contributor, genre, etc.) and circulation data (hold, checkout, etc)"
 
-  - name: "Digital Media Store Analysis"
+    #project name
+  - name: "Video Game Sales Analysis"
     #URL is optional
-    git_url: "https://github.com/delaram-m/digital-media-store-analysis"
+    git_url: "https://github.com/delaram-m/video-game-sales-analysis"
     # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: "Addressed multiple questions about a digital media store through analyzing data in a SQLite database with SQL queries"
+    description: "Analyzed a video games sales dataset in Microsoft Excel including pivot tables and charts aiming to address specific business questions"
+
+#
+#  - name: "Digital Media Store Analysis"
+#    #URL is optional
+#    git_url: "https://github.com/delaram-m/digital-media-store-analysis"
+#    # The project description must start with an action verb (https://bit.ly/3guO98u)
+#    description: "Addressed multiple questions about a digital media store through analyzing data in a SQLite database with SQL queries"
 
   - name: "Coffee Vending Machine Sales Report"
     #URL is optional
@@ -124,12 +126,12 @@ highlighted_projects:
     # The project description must start with an action verb (https://bit.ly/3guO98u)
     description: "Addressed specific business questions using a Power BI report for a coffee vending machine sales dataset including line charts, a column chart, a donut chart, and a slicer"
 
-  - name: "Analysis and Review of the Keyword \"Alignment\" in AI Conference Papers"
-    #URL is optional
-    #git_url:
-    # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: "Analyzed and reviewed the appearance of the \"Alignment\" keyword in papers of several AI Conferences
-                  and composed a report to describe the methodology and present statistics and patterns discovered"
+#  - name: "Analysis and Review of the Keyword \"Alignment\" in AI Conference Papers"
+#    #URL is optional
+#    #git_url:
+#    # The project description must start with an action verb (https://bit.ly/3guO98u)
+#    description: "Analyzed and reviewed the appearance of the \"Alignment\" keyword in papers of several AI Conferences
+#                  and composed a report to describe the methodology and present statistics and patterns discovered"
 
   - name: "Precipitation Forecasting Using Climate Data"
     #URL is optional
@@ -137,17 +139,17 @@ highlighted_projects:
     # The project description must start with an action verb (https://bit.ly/3guO98u)
     description: "Visualized data and trained some machine learning models on data using scikit-learn and evaluated models' performance"
 
-  - name: "Exploratory Data Analysis of Employee Absence Data"
-    #URL is optional
-    #git_url:
-    # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: "Extracted statistics and transformed and visualized data using Python data libraries to conduct exploratory data analysis"
+#  - name: "Exploratory Data Analysis of Employee Absence Data"
+#    #URL is optional
+#    #git_url:
+#    # The project description must start with an action verb (https://bit.ly/3guO98u)
+#    description: "Extracted statistics and transformed and visualized data using Python data libraries to conduct exploratory data analysis"
 
-  - name: "Digital Image Processing Intensity Transformations"
-    #URL is optional
-    #git_url: "https://github.com/delaram-m/intensity-transformation"
-    # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: "Implemented multiple digital image processing intensity transformations using Python and NumPy"
+#  - name: "Digital Image Processing Intensity Transformations"
+#    #URL is optional
+#    #git_url: "https://github.com/delaram-m/intensity-transformation"
+#    # The project description must start with an action verb (https://bit.ly/3guO98u)
+#    description: "Implemented multiple digital image processing intensity transformations using Python and NumPy"
 
 
 #  - name: "Machine Learning"
