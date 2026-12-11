@@ -56,3 +56,24 @@ SELECT
 FROM
     retail;
 
+-- Q8: Calculate total revenue by YYYYMM
+SELECT
+    CAST(
+            EXTRACT(
+                    YEAR
+                    FROM
+                    invoice_date
+            ) * 100 + EXTRACT(
+                    MONTH
+                    FROM
+                    invoice_date
+                      ) AS VARCHAR
+    ) AS yyyymm,
+    SUM(unit_price * quantity)
+FROM
+    retail
+GROUP BY
+    yyyymm
+ORDER BY
+    yyyymm;
+
