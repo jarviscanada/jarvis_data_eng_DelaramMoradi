@@ -1,6 +1,6 @@
 # Delaram Moradi . Jarvis Consulting
 
-University of Waterloo computer science master's alumna with a passion for data and analytics, now at Jarvis Consulting Group focusing on data engineering, with a background covering projects and trainings in relational database design and implementation, data modeling and warehousing, data visualization and analysis using Python, SQL, Excel, and Power BI, data science, data and computing platforms including Snowflake, Databricks, AWS, GCP, and MS Azure, and AI agents and workflows
+University of Waterloo computer science master's alumna with a passion for data and analytics, now at Jarvis Consulting Group focusing on data engineering, with a background covering projects and trainings in relational database design and implementation, data modeling and warehousing, data visualization and analysis using Python, SQL, Excel, and Power BI, data science, data and computing platforms including Snowflake, Databricks, AWS, and MS Azure, and AI agents and workflows
 
 ## Skills
 
