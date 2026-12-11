@@ -50,5 +50,9 @@ FROM
             SUM(quantity * unit_price) > 0
     ) AS invoice_amounts;
 
-
+-- Q7: Calculate total revenue (e.g. sum of unit_price * quantity)
+SELECT
+    SUM(unit_price * quantity)
+FROM
+    retail;
 
