@@ -28,3 +28,9 @@ SELECT
 FROM
     retail;
 
+-- Q5: number of SKU/merchants (e.g. unique stock code)
+SELECT
+    COUNT(DISTINCT stock_code)
+FROM
+    retail;
+
