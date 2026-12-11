@@ -9,8 +9,11 @@ FROM
 LIMIT
     10;
 
--- Check # of records
-YOUR QUERY GOES HERE
+-- Q2: Check # of records
+SELECT
+    COUNT(*)
+FROM
+    retail;
 
 -- number of clients (e.g. unique client ID)
 YOUR QUERY GOES HERE
