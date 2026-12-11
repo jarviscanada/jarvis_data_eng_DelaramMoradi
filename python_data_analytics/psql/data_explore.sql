@@ -6,7 +6,7 @@ SELECT
     *
 FROM
     retail
-        limit
+LIMIT
     10;
 
 -- Check # of records
