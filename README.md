@@ -27,7 +27,7 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_DelaramMor
 
 **Digital Media Store Analysis** [[GitHub](https://github.com/delaram-m/digital-media-store-analysis)]: Responded to business questions covering revenue, customer spending, and employee performance using complex SQL queries (including window functions, subqueries, multi-table joins, self join, and aggregate functions) and documented queries, their outputs, and findings in a structured, reproducible format using SQL, CSV, and Markdown files
 
-**Coffee Vending Machine Sales Report** [[GitHub](https://github.com/delaram-m/coffee-vending-machine-sales-report)]: Addressed specific business questions using a Power BI report for a coffee vending machine sales dataset including line charts, a column chart, a donut chart, and a slicer
+**Coffee Vending Machine Sales Report** [[GitHub](https://github.com/delaram-m/coffee-vending-machine-sales-report)]: Imported data from a Kaggle dataset of more than 3.5k rows in Power BI and transformed the data in Power Query Editor, created a Power BI report for coffee vending machine sales in a specific year including charts and a slicer to visualize data, executed DAX queries to calculate specific coffee type or monthly sales ratios of interest for reporting in a Markdown file, and derived actionable insights and recommendations on machine refilling and marketing campaigns to address key business questions
 
 
 ## Professional Experiences
