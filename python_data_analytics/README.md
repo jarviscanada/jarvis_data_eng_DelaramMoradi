@@ -46,4 +46,10 @@ the marketing team should aim to increase the frequency of these customers.
 
 
 ## Improvements
-- List three improvements that you want to do if you got more time
+
+If I had more time, I would make the following improvements to the project:
+
+
+- Use insights from the Jupyter Notebook to provide a comprehensive list of detailed suggestions to the LGS marketing team
+- Train machine learning models to predict a customer's RFM metrics after 6 months
+- Add annual data comparison to the Jupyter Notebook (currently most sections are monthly data comparison)
