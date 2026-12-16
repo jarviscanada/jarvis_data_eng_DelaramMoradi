@@ -33,8 +33,16 @@ Below, you can see a diagram of the architecture of the LGS web app, the data fi
 
 
 ### Data Analytics and Wrangling
-- Create a link that points to your Jupyter notebook (use the relative path `./retail_data_analytics_wrangling.ipynb`)
-- Discuss how would you use the data to help LGS to increase their revenue (e.g. design a new marketing strategy with data you provided)
+
+The initial data exploration is documented in [a .sql file](psql/data_explore.sql),
+and the data analysis is done in [a Jupyter Notebook](./retail_data_analytics_wrangling.ipynb).
+
+One of the most useful sections of the Jupyter Notebook for the LGS marketing team is the RFM segmentation.
+This segmentation can help the marketing team in designing targeted marketing campaigns for different groups of customers
+to increase the RFM metrics of each group.
+
+For example, one of the segments is "Potential Loyalists", the customers with very high recency and medium frequency;
+the marketing team should aim to increase the frequency of these customers.
 
 
 ## Improvements
