@@ -20,7 +20,7 @@
   "github_repo_root_url": "https://github.com/jarviscanada/jarvis_data_eng_DelaramMoradi",
   "highlighted_projects": [
     {
-      "description": "Designed an ERD (Entity Relationship Diagram) for a public library's catalogue data (work, item, copy, contributor, genre, etc.) and circulation data (hold, checkout, etc) and implemented a SQLite database for the library using SQL and Python",
+      "description": " Designed a normalized relational database with over 30 tables and 50 foreign keys to model a library’s catalogue and circulation data, documented the data model using an ERD (Entity Relationship Diagram), and implemented a SQLite database for the library using SQL and Python",
       "git_url": "https://github.com/delaram-m/library-database",
       "name": "Library Database"
     },
@@ -29,7 +29,7 @@
       "name": "Precipitation Forecasting Using Climate Data"
     },
     {
-      "description": "Addressed multiple questions about a digital media store through analyzing data in a SQLite database with SQL queries",
+      "description": "Addressed key business questions about a digital media store through analyzing data in a SQLite database with SQL queries and documented the results in a MarkDown file",
       "git_url": "https://github.com/delaram-m/digital-media-store-analysis",
       "name": "Digital Media Store Analysis"
     },

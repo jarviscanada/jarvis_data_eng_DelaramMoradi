@@ -21,11 +21,11 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_DelaramMor
 
 
 ## Highlighted Projects
-**Library Database** [[GitHub](https://github.com/delaram-m/library-database)]: Designed an ERD (Entity Relationship Diagram) for a public library's catalogue data (work, item, copy, contributor, genre, etc.) and circulation data (hold, checkout, etc) and implemented a SQLite database for the library using SQL and Python
+**Library Database** [[GitHub](https://github.com/delaram-m/library-database)]:  Designed a normalized relational database with over 30 tables and 50 foreign keys to model a library’s catalogue and circulation data, documented the data model using an ERD (Entity Relationship Diagram), and implemented a SQLite database for the library using SQL and Python
 
 **Precipitation Forecasting Using Climate Data**: Visualized data, trained some machine learning models on data, and evaluated models' performance in a Jupyter Notebook using Python libraries including Pandas, scikit-learn, Matplotlib, and Seaborn
 
-**Digital Media Store Analysis** [[GitHub](https://github.com/delaram-m/digital-media-store-analysis)]: Addressed multiple questions about a digital media store through analyzing data in a SQLite database with SQL queries
+**Digital Media Store Analysis** [[GitHub](https://github.com/delaram-m/digital-media-store-analysis)]: Addressed key business questions about a digital media store through analyzing data in a SQLite database with SQL queries and documented the results in a MarkDown file
 
 **Coffee Vending Machine Sales Report** [[GitHub](https://github.com/delaram-m/coffee-vending-machine-sales-report)]: Addressed specific business questions using a Power BI report for a coffee vending machine sales dataset including line charts, a column chart, a donut chart, and a slicer
 
