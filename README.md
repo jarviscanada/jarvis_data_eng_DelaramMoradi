@@ -23,7 +23,7 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_DelaramMor
 ## Highlighted Projects
 **Library Database** [[GitHub](https://github.com/delaram-m/library-database)]:  Designed a normalized relational database with over 30 tables and 50 foreign keys to model a library’s catalogue and circulation data, documented the data model using an ERD (Entity Relationship Diagram), and implemented a SQLite database for the library using SQL and Python
 
-**Precipitation Forecasting Using Climate Data**: Visualized data, trained some machine learning models on data, and evaluated models' performance in a Jupyter Notebook using Python libraries including Pandas, scikit-learn, Matplotlib, and Seaborn
+**Analysis and Review of the Keyword "Alignment" in AI Conference Papers**: Loaded a Hugging Face dataset of more than 100k rows into a Pandas dataframe in Jupyter Notebook using Python, extracted and visualized statistics using Matplotlib to effectively demonstrate patterns in the keyword’s appearance in papers, extracted data from approximately 50 sampled conference papers to gain contextual information, and composed a report to describe the methodology and present statistics and patterns discovered
 
 **Digital Media Store Analysis** [[GitHub](https://github.com/delaram-m/digital-media-store-analysis)]: Addressed key business questions about a digital media store through analyzing data in a SQLite database with SQL queries and documented the results in a MarkDown file
 
