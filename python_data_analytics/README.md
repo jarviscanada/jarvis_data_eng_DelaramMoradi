@@ -14,7 +14,7 @@ monthly new and existing users, RFM, and RFM segments.
 
 The LGS data was loaded from a PostgreSQL database running on Docker and also from a CSV file. The initial data exploration
 was done using SQL and is documented in a .sql file. The subsequent data analysis is done in a Jupyter Notebook using Python and
-Python libraries like Pandas, Matplotlib, SQLAlchemy, and Squarify.
+Python libraries like Pandas, Matplotlib, and SQLAlchemy.
 
 
 ## Implementaion
