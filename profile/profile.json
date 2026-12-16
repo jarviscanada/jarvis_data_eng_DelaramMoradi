@@ -25,7 +25,7 @@
       "name": "Library Database"
     },
     {
-      "description": "Visualized data and trained some machine learning models on data using scikit-learn and evaluated models' performance",
+      "description": "Visualized data, trained some machine learning models on data, and evaluated models' performance in a Jupyter Notebook using Python libraries including Pandas, scikit-learn, Matplotlib, and Seaborn",
       "name": "Precipitation Forecasting Using Climate Data"
     },
     {

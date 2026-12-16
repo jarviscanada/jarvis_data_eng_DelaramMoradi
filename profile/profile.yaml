@@ -128,7 +128,9 @@ highlighted_projects:
     #URL is optional
     #git_url:
     # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: "Visualized data and trained some machine learning models on data using scikit-learn and evaluated models' performance"
+    description: "Visualized data, trained some machine learning models on data, and
+    evaluated models' performance in a Jupyter Notebook using Python libraries including
+    Pandas, scikit-learn, Matplotlib, and Seaborn"
 
 #    #project name
 #  - name: "Video Game Sales Analysis"

@@ -23,7 +23,7 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_DelaramMor
 ## Highlighted Projects
 **Library Database** [[GitHub](https://github.com/delaram-m/library-database)]: Designed an ERD (Entity Relationship Diagram) for a public library's catalogue data (work, item, copy, contributor, genre, etc.) and circulation data (hold, checkout, etc) and implemented a SQLite database for the library using SQL and Python
 
-**Precipitation Forecasting Using Climate Data**: Visualized data and trained some machine learning models on data using scikit-learn and evaluated models' performance
+**Precipitation Forecasting Using Climate Data**: Visualized data, trained some machine learning models on data, and evaluated models' performance in a Jupyter Notebook using Python libraries including Pandas, scikit-learn, Matplotlib, and Seaborn
 
 **Digital Media Store Analysis** [[GitHub](https://github.com/delaram-m/digital-media-store-analysis)]: Addressed multiple questions about a digital media store through analyzing data in a SQLite database with SQL queries
 
