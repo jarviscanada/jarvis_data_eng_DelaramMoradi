@@ -7,13 +7,19 @@ github_repo_root_url: https://github.com/jarviscanada/jarvis_data_eng_DelaramMor
 
 # Introduce yourself, your academic and professional background.
 # What excites you about the software industry and your passion. At least 80 words
-summary: "University of Waterloo computer science master's alumna with a passion for data and analytics,
-now at Jarvis Consulting Group focusing on data engineering,
-with a background covering projects and trainings in relational database design and implementation,
-data modeling and warehousing, data visualization and analysis using Python, SQL, Excel, and Power BI, data science,
-data and computing platforms including Snowflake, Databricks, AWS, and MS Azure, and AI agents and workflows"
-
-
+summary: "
+I am a Technical Consultant Trainee at the Jarvis Consulting Group with a focus on data engineering.
+At Jarvis, I have worked on a Linux cluster monitoring project (using Docker, Bash scripts, Crontab, and PostgreSQL) and
+ data analysis projects (using SQL, Python, and Jupyter Notebook).
+I graduated with a computer science master's degree from the University of Waterloo
+where I co-authored 3 conference papers published in Springer Nature's Lecture Notes in Computer Science,
+a widely recognized book series in the field.
+I have a background covering relational database design, data modeling and warehousing,
+data analysis, and data science. In one of my personal projects, I designed a
+normalized relational database with over 30 tables and 50 foreign keys to model a library's catalogue and circulation data.
+I am excited to help organizations build reliable data pipelines and generate actionable insights
+from raw data.
+"
 
 # Group your skills by level.
 # Your skills can be anything software related (e.g. language, frameworks, methodologies, software, etc.).
