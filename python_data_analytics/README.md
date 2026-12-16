@@ -42,7 +42,7 @@ This segmentation can help the marketing team in designing targeted marketing ca
 to increase the RFM metrics of each group.
 
 For example, one of the segments is "Potential Loyalists", the customers with very high recency and medium frequency;
-the marketing team should aim to increase the frequency of these customers.
+the marketing team could aim to increase the frequency of these customers.
 
 
 ## Improvements
