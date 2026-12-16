@@ -114,10 +114,10 @@ highlighted_projects:
     git_url: "https://github.com/delaram-m/library-database"
     # The project description must start with an action verb (https://bit.ly/3guO98u)
     description: "
-    Designed a normalized relational database with over 30 tables and 50 foreign keys to model a library’s catalogue
-     and circulation data,
-     documented the data model using an ERD (Entity Relationship Diagram),
-     and implemented a SQLite database for the library using SQL and Python"
+    Designed a normalized relational database with over 30 tables and 50 foreign keys to model a library’s catalogue and circulation data,
+    documented the data model using an ERD (Entity Relationship Diagram),
+    executed over 30 SQL commands to implement a SQLite database including constraints and foreign key references,
+    and ran multiple Python scripts to populate various lookup tables with initial data"
 
   - name: "Analysis and Review of the Keyword \"Alignment\" in AI Conference Papers"
     #URL is optional
