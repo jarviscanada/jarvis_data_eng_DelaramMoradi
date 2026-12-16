@@ -47,6 +47,10 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_DelaramMor
 
 
 ## Miscellaneous
+- Explore the Analytics Process That Turns Data Into Insights, by Microsoft Learn, 2026
+- Explore Azure Storage for Nonrelational Data, by Microsoft Learn, 2026
+- Explore Fundamental Relational Data Concepts, by Microsoft Learn, 2026
+- Introduction to Microsoft Azure Data Core Data Concepts, by Microsoft Learn, 2026
 - Agents and Workflows, by OpenAI Academy, 2026
 - AI Fluency: Frameworks & Foundations, by Anthropic Education, 2026
 - Databricks Fundamentals, by Databricks Academy, 2026
