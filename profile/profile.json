@@ -25,18 +25,17 @@
       "name": "Library Database"
     },
     {
-      "description": "Analyzed a video games sales dataset in Microsoft Excel including pivot tables and charts aiming to address specific business questions",
-      "git_url": "https://github.com/delaram-m/video-game-sales-analysis",
-      "name": "Video Game Sales Analysis"
+      "description": "Analyzed and reviewed the appearance of the \"Alignment\" keyword in papers of several AI Conferences and composed a report to describe the methodology and present statistics and patterns discovered",
+      "name": "Analysis and Review of the Keyword \"Alignment\" in AI Conference Papers"
+    },
+    {
+      "description": "Visualized data and trained some machine learning models on data using scikit-learn and evaluated models' performance",
+      "name": "Precipitation Forecasting Using Climate Data"
     },
     {
       "description": "Addressed specific business questions using a Power BI report for a coffee vending machine sales dataset including line charts, a column chart, a donut chart, and a slicer",
       "git_url": "https://github.com/delaram-m/coffee-vending-machine-sales-report",
       "name": "Coffee Vending Machine Sales Report"
-    },
-    {
-      "description": "Visualized data and trained some machine learning models on data using scikit-learn and evaluated models' performance",
-      "name": "Precipitation Forecasting Using Climate Data"
     }
   ],
   "jarvis_projects": [
