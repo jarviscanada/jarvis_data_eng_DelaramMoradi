@@ -4,9 +4,9 @@
 
 ## Skills
 
-**Proficient:** Python, SQL, RDBMS (including PostgreSQL and SQLite), ERD, Snowflake, Microsoft Azure, Version control (including Git, GitHub, GitLab, and Gitflow), Bash, Docker, Linux distributions (including Rocky Linux, Ubuntu, and Xubuntu), Microsoft Power BI
+**Proficient:** Python, SQL, RDBMS (including PostgreSQL and SQLite), ERD, Snowflake, Microsoft Azure, Version control (including Git, GitHub, GitLab, and Gitflow), Bash, Docker, Linux distributions (including Rocky Linux, Ubuntu, and Xubuntu), Jupyter Notebook, Microsoft Power BI
 
-**Competent:** Python data libraries (including Pandas, NumPy, SciPy, scikit-learn, Matplotlib, and Seaborn), mpi4py, Django, JavaScript, p5.js, ml5.js, HTML, CSS, Java, JUnit, Java Swing, Kotlin, C, C++, Jupyter Notebook, Google Colab, UML, AI tools and coding agents (GitHub Copilot, Junie by JetBrains, Claude, ChatGPT, MS Copilot, Gemini)
+**Competent:** Python data libraries (including Pandas, NumPy, SciPy, scikit-learn, Matplotlib, and Seaborn), mpi4py, Django, JavaScript, p5.js, ml5.js, HTML, CSS, Java, JUnit, Java Swing, Kotlin, C, C++, Google Colab, UML, AI tools and coding agents (GitHub Copilot, Junie by JetBrains, Claude, ChatGPT, MS Copilot, Gemini)
 
 **Familiar:** Databricks, AWS, React, Node.js, Express.js
 

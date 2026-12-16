@@ -102,7 +102,6 @@
       "Kotlin",
       "C",
       "C++",
-      "Jupyter Notebook",
       "Google Colab",
       "UML",
       "AI tools and coding agents (GitHub Copilot, Junie by JetBrains, Claude, ChatGPT, MS Copilot, Gemini)"
@@ -125,6 +124,7 @@
       "Bash",
       "Docker",
       "Linux distributions (including Rocky Linux, Ubuntu, and Xubuntu)",
+      "Jupyter Notebook",
       "Microsoft Power BI"
     ]
   },
