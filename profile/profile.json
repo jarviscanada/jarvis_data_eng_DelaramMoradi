@@ -47,7 +47,7 @@
     {
       "description": "Wrote Bash scripts to gather data regarding hardware specifications and resource usage in a Linux cluster using PostgreSQL, Docker, and Crontab",
       "git_url": "/linux_sql",
-      "name": "Cluster Monitor"
+      "name": "Linux Cluster Monitoring Agent"
     }
   ],
   "name": "Delaram Moradi",
