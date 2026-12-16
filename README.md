@@ -21,11 +21,11 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_DelaramMor
 
 
 ## Highlighted Projects
-**Library Database** [[GitHub](https://github.com/delaram-m/library-database)]: Designed and implemented a SQLite relational database for a public library's catalogue data (work, item, copy, contributor, genre, etc.) and circulation data (hold, checkout, etc)
-
-**Analysis and Review of the Keyword "Alignment" in AI Conference Papers**: Analyzed and reviewed the appearance of the "Alignment" keyword in papers of several AI Conferences and composed a report to describe the methodology and present statistics and patterns discovered
+**Library Database** [[GitHub](https://github.com/delaram-m/library-database)]: Designed an ERD (Entity Relationship Diagram) for a public library's catalogue data (work, item, copy, contributor, genre, etc.) and circulation data (hold, checkout, etc) and implemented a SQLite database for the library using SQL and Python
 
 **Precipitation Forecasting Using Climate Data**: Visualized data and trained some machine learning models on data using scikit-learn and evaluated models' performance
+
+**Digital Media Store Analysis** [[GitHub](https://github.com/delaram-m/digital-media-store-analysis)]: Addressed multiple questions about a digital media store through analyzing data in a SQLite database with SQL queries
 
 **Coffee Vending Machine Sales Report** [[GitHub](https://github.com/delaram-m/coffee-vending-machine-sales-report)]: Addressed specific business questions using a Power BI report for a coffee vending machine sales dataset including line charts, a column chart, a donut chart, and a slicer
 

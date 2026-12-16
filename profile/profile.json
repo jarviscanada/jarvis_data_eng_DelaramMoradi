@@ -20,17 +20,18 @@
   "github_repo_root_url": "https://github.com/jarviscanada/jarvis_data_eng_DelaramMoradi",
   "highlighted_projects": [
     {
-      "description": "Designed and implemented a SQLite relational database for a public library's catalogue data (work, item, copy, contributor, genre, etc.) and circulation data (hold, checkout, etc)",
+      "description": "Designed an ERD (Entity Relationship Diagram) for a public library's catalogue data (work, item, copy, contributor, genre, etc.) and circulation data (hold, checkout, etc) and implemented a SQLite database for the library using SQL and Python",
       "git_url": "https://github.com/delaram-m/library-database",
       "name": "Library Database"
     },
     {
-      "description": "Analyzed and reviewed the appearance of the \"Alignment\" keyword in papers of several AI Conferences and composed a report to describe the methodology and present statistics and patterns discovered",
-      "name": "Analysis and Review of the Keyword \"Alignment\" in AI Conference Papers"
-    },
-    {
       "description": "Visualized data and trained some machine learning models on data using scikit-learn and evaluated models' performance",
       "name": "Precipitation Forecasting Using Climate Data"
+    },
+    {
+      "description": "Addressed multiple questions about a digital media store through analyzing data in a SQLite database with SQL queries",
+      "git_url": "https://github.com/delaram-m/digital-media-store-analysis",
+      "name": "Digital Media Store Analysis"
     },
     {
       "description": "Addressed specific business questions using a Power BI report for a coffee vending machine sales dataset including line charts, a column chart, a donut chart, and a slicer",
