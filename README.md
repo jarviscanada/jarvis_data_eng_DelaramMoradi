@@ -21,7 +21,7 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_DelaramMor
 
 
 ## Highlighted Projects
-**Library Database** [[GitHub](https://github.com/delaram-m/library-database)]:  Designed a normalized relational database with over 30 tables and 50 foreign keys to model a library’s catalogue and circulation data, documented the data model using an ERD (Entity Relationship Diagram), executed over 30 SQL commands to implement a SQLite database including constraints and foreign key references, and ran multiple Python scripts to populate various lookup tables with initial data
+**Library Database** [[GitHub](https://github.com/delaram-m/library-database)]:  Designed a normalized relational database with over 30 tables and 50 foreign keys to model a library’s catalogue and circulation data, documented the data model using an ERD (Entity Relationship Diagram), executed over 30 DDL (Data Definition Language) commands to implement a SQLite database including constraints and foreign key references, and ran multiple Python scripts to populate various lookup tables with initial data
 
 **Analysis and Review of the Keyword "Alignment" in AI Conference Papers**: Loaded a Hugging Face dataset of more than 100k rows into a Pandas dataframe in Jupyter Notebook using Python, extracted and visualized statistics using Matplotlib to effectively demonstrate patterns in the keyword’s appearance in papers, extracted data from approximately 50 sampled conference papers to gain contextual information, and composed a report to describe the methodology and present statistics and patterns discovered
 

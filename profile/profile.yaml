@@ -113,7 +113,7 @@ highlighted_projects:
     description: "
     Designed a normalized relational database with over 30 tables and 50 foreign keys to model a library’s catalogue and circulation data,
     documented the data model using an ERD (Entity Relationship Diagram),
-    executed over 30 SQL commands to implement a SQLite database including constraints and foreign key references,
+    executed over 30 DDL (Data Definition Language) commands to implement a SQLite database including constraints and foreign key references,
     and ran multiple Python scripts to populate various lookup tables with initial data"
 
   - name: "Analysis and Review of the Keyword \"Alignment\" in AI Conference Papers"
