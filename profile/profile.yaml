@@ -148,8 +148,9 @@ highlighted_projects:
     #URL is optional
     git_url: "https://github.com/delaram-m/digital-media-store-analysis"
     # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: "Addressed key business questions about a digital media store through analyzing data
-     in a SQLite database with SQL queries and documented the results in a MarkDown file"
+    description: "Responded to business questions covering revenue, customer spending, and employee performance using
+     complex SQL queries (including window functions, subqueries, multi-table joins, self join, and aggregate functions)
+     and documented queries, their outputs, and findings in a structured, reproducible format using SQL, CSV, and Markdown files"
 
 
 

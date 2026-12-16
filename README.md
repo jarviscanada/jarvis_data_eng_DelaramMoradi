@@ -25,7 +25,7 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_DelaramMor
 
 **Analysis and Review of the Keyword "Alignment" in AI Conference Papers**: Loaded a Hugging Face dataset of more than 100k rows into a Pandas dataframe in Jupyter Notebook using Python, extracted and visualized statistics using Matplotlib to effectively demonstrate patterns in the keyword’s appearance in papers, extracted data from approximately 50 sampled conference papers to gain contextual information, and composed a report to describe the methodology and present statistics and patterns discovered
 
-**Digital Media Store Analysis** [[GitHub](https://github.com/delaram-m/digital-media-store-analysis)]: Addressed key business questions about a digital media store through analyzing data in a SQLite database with SQL queries and documented the results in a MarkDown file
+**Digital Media Store Analysis** [[GitHub](https://github.com/delaram-m/digital-media-store-analysis)]: Responded to business questions covering revenue, customer spending, and employee performance using complex SQL queries (including window functions, subqueries, multi-table joins, self join, and aggregate functions) and documented queries, their outputs, and findings in a structured, reproducible format using SQL, CSV, and Markdown files
 
 **Coffee Vending Machine Sales Report** [[GitHub](https://github.com/delaram-m/coffee-vending-machine-sales-report)]: Addressed specific business questions using a Power BI report for a coffee vending machine sales dataset including line charts, a column chart, a donut chart, and a slicer
 
