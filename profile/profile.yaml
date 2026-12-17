@@ -77,7 +77,10 @@ jarvis_projects:
     git_url: "/linux_sql"
     # The project description allows hiring managers to understand your project and technologies you used(e.g. programming languages, libraries, algorithms, hardware, tools, etc.).
     # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: "Wrote Bash scripts to gather data regarding hardware specifications and resource usage in a Linux cluster using PostgreSQL, Docker, and Crontab."
+    description: "
+    The purpose of this project is to record hardware specifications and resource usage data of a multi-node Linux cluster.
+    The data is collected using Bash scripts and Crontab and is stored in a PostgreSQL database provisioned by Docker.
+    "
 #  - name: "Core Java Apps"
 #    git_url: "/core_java"
 #    description:
