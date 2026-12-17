@@ -155,7 +155,7 @@ highlighted_projects:
     #URL is optional
     git_url: "https://github.com/delaram-m/coffee-vending-machine-sales-report"
     # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: "Imported data from a Kaggle dataset of more than 3.5k rows in Power BI and transformed the data in Power Query Editor,
+    description: "Imported data from a Kaggle dataset in Power BI and transformed the data in Power Query Editor,
     created a Power BI report for coffee vending machine sales in a specific year including charts and a slicer to visualize data,
     executed DAX queries to calculate specific coffee type or monthly sales ratios of interest for reporting in a Markdown file,
     and derived actionable insights and recommendations on machine refilling and marketing campaigns to address key business questions"
