@@ -116,22 +116,25 @@ highlighted_projects:
     executed over 30 DDL (Data Definition Language) commands to implement a SQLite database including constraints and foreign key references,
     and ran multiple Python scripts to populate various lookup tables with initial data"
 
-  - name: "Analysis and Review of the Keyword \"Alignment\" in AI Conference Papers"
-    #URL is optional
-    #git_url:
-    # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: "Loaded a Hugging Face dataset of more than 100k rows into a Pandas dataframe in Jupyter Notebook using Python,
-    extracted and visualized statistics using Matplotlib to effectively demonstrate patterns in the keyword’s appearance in papers,
-    extracted data from approximately 50 sampled conference papers to gain contextual information,
-    and composed a report to describe the methodology and present statistics and patterns discovered"
-
-#  - name: "Precipitation Forecasting Using Climate Data"
+#  - name: "Analysis and Review of the Keyword \"Alignment\" in AI Conference Papers"
 #    #URL is optional
 #    #git_url:
 #    # The project description must start with an action verb (https://bit.ly/3guO98u)
-#    description: "Loaded a climate data CSV dataset of more than 140k rows as a Pandas dataframe in a Jupyter and preprocessed the data,
-#    visualized data with heat map and bar plot using Matplotlib and Seaborn to explore patterns and correlations,
-#    trained decision tree, KNN, and SVM machine learning models on data using scikit-learn and evaluated models’ performance"
+#    description: "Loaded a Hugging Face dataset of more than 100k rows into a Pandas dataframe in Jupyter Notebook using Python,
+#    extracted and visualized statistics using Matplotlib to effectively demonstrate patterns in the keyword’s appearance in papers,
+#    extracted data from approximately 50 sampled conference papers to gain contextual information,
+#    and composed a report to describe the methodology and present statistics and patterns discovered"
+
+  - name: "Precipitation Forecasting Using Climate Data"
+    #URL is optional
+    #git_url:
+    # The project description must start with an action verb (https://bit.ly/3guO98u)
+    description: "
+    Collaboratively worked on this project as part of a team using Python in Google Colab to forecast precipitation,
+    we loaded a climate data CSV dataset of more than 140k rows as a Pandas dataframe and preprocessed the data,
+    transformed some data using SciPy to make them more normally distributed for creating a joint,
+    and trained decision tree, KNN, and SVM machine learning models on data using scikit-learn and evaluated models' performance
+    "
 
 #    #project name
 #  - name: "Video Game Sales Analysis"
