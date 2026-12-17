@@ -83,7 +83,7 @@ jarvis_projects:
     # The project description must start with an action verb (https://bit.ly/3guO98u)
     description: "
     Wrote bash scripts and used Crontab to automatically record hardware specifications and resource usage data of
-    a multi-node Linux cluster and store the data in a PostgreSQL database provisioned by Docker.
+    a multi-node Linux cluster and store the data in a PostgreSQL database provisioned in Docker.
     "
 #  - name: "Core Java Apps"
 #    git_url: "/core_java"
