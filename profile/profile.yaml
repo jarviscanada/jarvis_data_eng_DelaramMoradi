@@ -200,7 +200,8 @@ professional_experience:
     company: "Jarvis Consulting Group"
     duration: "2026-present"
     # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: "Completed various projects including a project for gathering hardware specifications and
+    description: "Completed various projects spanning different areas including a project for gathering
+    hardware specifications and
     resource usage data in a Linux cluster using PostgreSQL, Docker, and Crontab, and a project for creating a
     country club's database and writing queries to answer questions regarding the country club's data using
      PostgreSQL, Docker, SQL, and DBeaver."
