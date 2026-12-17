@@ -46,7 +46,7 @@
       "name": "RDBMS and SQL"
     },
     {
-      "description": " The purpose of this project is to record hardware specifications and resource usage data of a multi-node Linux cluster. The data is collected using Bash scripts and Crontab and is stored in a PostgreSQL database provisioned by Docker. ",
+      "description": " Wrote bash scripts and used Crontab to automatically record hardware specifications and resource usage data of a multi-node Linux cluster and store the data in a PostgreSQL database provisioned by Docker. ",
       "git_url": "/linux_sql",
       "name": "Linux Cluster Monitoring Agent"
     }

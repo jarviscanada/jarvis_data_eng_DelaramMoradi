@@ -17,7 +17,7 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_DelaramMor
 
 **RDBMS and SQL** [[GitHub](https://github.com/jarviscanada/jarvis_data_eng_DelaramMoradi/tree/master/sql)]: Created a database for a country club's data and wrote queries to answer questions regarding the data using PostgreSQL, Docker, SQL, and DBeaver.
 
-**Linux Cluster Monitoring Agent** [[GitHub](https://github.com/jarviscanada/jarvis_data_eng_DelaramMoradi/tree/master/linux_sql)]:  The purpose of this project is to record hardware specifications and resource usage data of a multi-node Linux cluster. The data is collected using Bash scripts and Crontab and is stored in a PostgreSQL database provisioned by Docker. 
+**Linux Cluster Monitoring Agent** [[GitHub](https://github.com/jarviscanada/jarvis_data_eng_DelaramMoradi/tree/master/linux_sql)]:  Wrote bash scripts and used Crontab to automatically record hardware specifications and resource usage data of a multi-node Linux cluster and store the data in a PostgreSQL database provisioned by Docker. 
 
 
 ## Highlighted Projects
