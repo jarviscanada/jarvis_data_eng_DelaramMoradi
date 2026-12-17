@@ -72,12 +72,12 @@ jarvis_projects:
     git_url: "/sql"
     # The project description allows hiring managers to understand your project and technologies you used(e.g. programming languages, libraries, algorithms, hardware, tools, etc.).
     # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: "Created a database for a country club's data and wrote queries to answer questions regarding the data using PostgreSQL, Docker, SQL, and DBeaver"
+    description: "Created a database for a country club's data and wrote queries to answer questions regarding the data using PostgreSQL, Docker, SQL, and DBeaver."
   - name: "Linux Cluster Monitoring Agent"
     git_url: "/linux_sql"
     # The project description allows hiring managers to understand your project and technologies you used(e.g. programming languages, libraries, algorithms, hardware, tools, etc.).
     # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: "Wrote Bash scripts to gather data regarding hardware specifications and resource usage in a Linux cluster using PostgreSQL, Docker, and Crontab"
+    description: "Wrote Bash scripts to gather data regarding hardware specifications and resource usage in a Linux cluster using PostgreSQL, Docker, and Crontab."
 #  - name: "Core Java Apps"
 #    git_url: "/core_java"
 #    description:
@@ -114,7 +114,7 @@ highlighted_projects:
     Designed a normalized relational database with over 30 tables and 50 foreign keys to model a library’s catalogue and circulation data,
     documented the data model using an ERD (Entity Relationship Diagram),
     executed over 30 DDL (Data Definition Language) commands to implement a SQLite database including constraints and foreign key references,
-    and ran multiple Python scripts to populate various lookup tables with initial data"
+    and ran multiple Python scripts to populate various lookup tables with initial data."
 
 #  - name: "Analysis and Review of the Keyword \"Alignment\" in AI Conference Papers"
 #    #URL is optional
@@ -130,10 +130,10 @@ highlighted_projects:
     #git_url:
     # The project description must start with an action verb (https://bit.ly/3guO98u)
     description: "
-    Collaboratively worked on this project as part of a team using Python in Google Colab to forecast precipitation,
-    we loaded a climate data CSV dataset of more than 140k rows as a Pandas dataframe and preprocessed the data,
+    Collaboratively worked on this project as part of a team using Python in Google Colab to forecast precipitation.
+    We loaded a climate data CSV dataset of more than 140k rows as a Pandas dataframe and preprocessed the data,
     transformed some data using SciPy to make them more normally distributed for creating a joint,
-    and trained decision tree, KNN, and SVM machine learning models on data using scikit-learn and evaluated models' performance
+    and trained decision tree, KNN, and SVM machine learning models on data using scikit-learn and evaluated models' performance.
     "
 
 #    #project name
@@ -150,7 +150,7 @@ highlighted_projects:
     # The project description must start with an action verb (https://bit.ly/3guO98u)
     description: "Responded to business questions covering revenue, customer spending, and employee performance using
      complex DQL (Data Query Language) commands (including window functions, subqueries, multi-table joins, self join, and aggregate functions)
-     and documented queries, their outputs, and findings in a structured, reproducible format using SQL, CSV, and Markdown files"
+     and documented queries, their outputs, and findings in a structured, reproducible format using SQL, CSV, and Markdown files."
 
 
 
@@ -161,7 +161,7 @@ highlighted_projects:
     description: "Imported data from a Kaggle dataset in Power BI and transformed the data in Power Query Editor,
     created a Power BI report for coffee vending machine sales in a specific year including charts and a slicer to visualize data,
     executed DAX queries to calculate specific coffee type or monthly sales ratios of interest for reporting in a Markdown file,
-    and derived actionable insights and recommendations on machine refilling and marketing campaigns to address key business questions"
+    and derived actionable insights and recommendations on machine refilling and marketing campaigns to address key business questions."
 
 
 
@@ -196,7 +196,7 @@ professional_experience:
     description: "Completed various projects including a project for gathering hardware specifications and
     resource usage data in a Linux cluster using PostgreSQL, Docker, and Crontab, and a project for creating a
     country club's database and writing queries to answer questions regarding the country club's data using
-     PostgreSQL, Docker, SQL, and DBeaver "
+     PostgreSQL, Docker, SQL, and DBeaver."
   - title: "Graduate Research Student"
     company: "University of Waterloo"
     duration: "2024-2026"
@@ -204,7 +204,7 @@ professional_experience:
     description: "Provided progress reports and independently defined and planned tasks on a weekly basis,
      wrote Python code that generates CSV or TXT data to explore patterns and bounds,
      collaborated with other researchers, including professors and postdocs, to solve problems, and
-     co-authored 3 conference papers published in Springer Nature's Lecture Notes in Computer Science"
+     co-authored 3 conference papers published in Springer Nature's Lecture Notes in Computer Science."
   - title: "Teaching Assistant"
     company: "University of Waterloo"
     duration: "2024-2026"
@@ -212,7 +212,7 @@ professional_experience:
     description: "Held office hours to respond to student questions and guide them in problem-solving,
     developed marking schemes collaboratively to ensure grading consistency,
     provided constructive feedback on essays to help students improve their writing and critical thinking,
-    and marked assignments and exams, and provided constructive feedback on them to students"
+    and marked assignments and exams, and provided constructive feedback on them to students."
 #  - title: "Tutor"
 #    company: "XYZ Company"
 #    duration: "2019"
