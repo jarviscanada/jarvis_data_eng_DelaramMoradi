@@ -46,7 +46,7 @@
       "name": "RDBMS and SQL"
     },
     {
-      "description": " Wrote bash scripts and used Crontab to automatically record hardware specifications and resource usage data of a multi-node Linux cluster and store the data in a PostgreSQL database provisioned in Docker. ",
+      "description": " Wrote bash scripts and used Crontab to automatically record hardware specifications and resource usage data of a Linux cluster and store the data in a PostgreSQL database provisioned in Docker. ",
       "git_url": "/linux_sql",
       "name": "Linux Cluster Monitoring Agent"
     }
