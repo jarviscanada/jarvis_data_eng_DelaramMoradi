@@ -209,10 +209,13 @@ professional_experience:
     company: "University of Waterloo"
     duration: "2024-2026"
     # The project description must start with an action verb (https://bit.ly/3guO98u)
-    description: "Provided progress reports and independently defined and planned tasks on a weekly basis,
-     wrote Python code that generates CSV or TXT data to explore patterns and bounds,
-     collaborated with other researchers, including professors and postdocs, to solve problems, and
-     co-authored 3 conference papers published in Springer Nature's Lecture Notes in Computer Science."
+    description: "
+    Co-authored 3 conference papers published in Springer Nature's Lecture Notes in Computer Science,
+    created a master's thesis focused on state complexity and successfully presented it to the committee members,
+    collaborated with other researchers, including professors and postdocs, to solve problems,
+    provided progress reports and independently defined and planned tasks on a weekly basis
+    and wrote Python code that generates CSV or TXT data to explore patterns and bounds.
+     "
   - title: "Teaching Assistant"
     company: "University of Waterloo"
     duration: "2024-2026"
