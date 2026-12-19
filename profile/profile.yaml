@@ -138,7 +138,9 @@ highlighted_projects:
     # The project description must start with an action verb (https://bit.ly/3guO98u)
     description: "
     Collaboratively worked on this project as part of a team using Python in Google Colab to forecast precipitation.
-    We loaded a climate data CSV dataset of more than 140k rows as a Pandas dataframe, preprocessed the data and
+    We loaded a climate data CSV dataset of more than 140k rows as a Pandas dataframe and preprocessed the data,
+    visualized data with heat map and bar plot using Matplotlib and Seaborn to explore patterns and correlations
+    and
     trained decision tree, KNN, and SVM machine learning models on data using scikit-learn and evaluated models' performance.
     "
 
